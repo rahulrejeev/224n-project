@@ -1,0 +1,802 @@
+[
+  {
+    "market_id": "686122",
+    "question": "Lighter market cap (FDV) >$1B one day after launch?",
+    "brier_score": 0.16000000000000003,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9998913977051427
+  },
+  {
+    "market_id": "556077",
+    "question": "Will lighter perform an airdrop by December 31? ",
+    "brier_score": 0.022500000000000006,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.98895949022741
+  },
+  {
+    "market_id": "556033",
+    "question": "Lighter market cap (FDV) >$2B one day after launch?",
+    "brier_score": 0.12249999999999998,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.5723725405137999
+  },
+  {
+    "market_id": "1082793",
+    "question": "Will Bitcoin dip to $85,000 in January?",
+    "brier_score": 0.12249999999999998,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.21552880993600332
+  },
+  {
+    "market_id": "642841",
+    "question": "Will Stable launch a token in 2025?",
+    "brier_score": 0.0025000000000000044,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9780850736735592
+  },
+  {
+    "market_id": "1082796",
+    "question": "Will Bitcoin dip to $80,000 in January?",
+    "brier_score": 0.42250000000000004,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9974251061765503
+  },
+  {
+    "market_id": "638492",
+    "question": "Will edgeX launch a token in 2025?",
+    "brier_score": 0.8648999999999999,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9962327900434839
+  },
+  {
+    "market_id": "929156",
+    "question": "Lighter Airdrop on December 30?",
+    "brier_score": 0.16000000000000003,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9998347462613636
+  },
+  {
+    "market_id": "521165",
+    "question": "Will Bitcoin dip to $85,000 by February 28, 2025?",
+    "brier_score": 0.7224999999999999,
+    "label": 0,
+    "embedding_pred": 0,
+    "embedding_prob": 0.017461345354500484
+  },
+  {
+    "market_id": "521164",
+    "question": "Will Bitcoin dip to $90,000 by February 28, 2025?",
+    "brier_score": 0.7224999999999999,
+    "label": 0,
+    "embedding_pred": 0,
+    "embedding_prob": 0.17327056145565503
+  },
+  {
+    "market_id": "563368",
+    "question": "Will Satoshi move any Bitcoin in 2025?",
+    "brier_score": 0.04000000000000001,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.06563317416074467
+  },
+  {
+    "market_id": "516861",
+    "question": "Will Bitcoin reach $1,000,000 by December 31, 2025?",
+    "brier_score": 0.0036,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.1655776954888975
+  },
+  {
+    "market_id": "1082748",
+    "question": "Will Bitcoin reach $150,000 in January?",
+    "brier_score": 0.09,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9986120964448439
+  },
+  {
+    "market_id": "516863",
+    "question": "Will Bitcoin reach $200,000 by December 31, 2025?",
+    "brier_score": 0.09,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9911389186491861
+  },
+  {
+    "market_id": "516878",
+    "question": "Will Ethereum hit $5,000 by December 31?",
+    "brier_score": 0.0625,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.7638463165037377
+  },
+  {
+    "market_id": "516926",
+    "question": "MicroStrategy sells any Bitcoin in 2025?",
+    "brier_score": 0.12249999999999998,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.4500369672817766
+  },
+  {
+    "market_id": "516864",
+    "question": "Will Bitcoin reach $150,000 by December 31, 2025?",
+    "brier_score": 0.12249999999999998,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9934107469120697
+  },
+  {
+    "market_id": "618949",
+    "question": "Will Bitcoin reach $200k in October?",
+    "brier_score": 0.0025000000000000005,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.8892146108166472
+  },
+  {
+    "market_id": "659233",
+    "question": "Will Bitcoin reach $200,000 in November?",
+    "brier_score": 0.010000000000000002,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9790768966103711
+  },
+  {
+    "market_id": "1082749",
+    "question": "Will Ethereum reach $6,000 in January?",
+    "brier_score": 0.010000000000000002,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.6610848543813522
+  },
+  {
+    "market_id": "601699",
+    "question": "No change in Fed interest rates after January 2026 meeting?",
+    "brier_score": 0.20249999999999996,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.33781602282529005
+  },
+  {
+    "market_id": "570361",
+    "question": "Fed decreases interest rates by 25 bps after December 2025 meeting?",
+    "brier_score": 0.09000000000000002,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9973688615964805
+  },
+  {
+    "market_id": "553811",
+    "question": "Fed decreases interest rates by 25 bps after October 2025 meeting?",
+    "brier_score": 0.42250000000000004,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.7318389533440488
+  },
+  {
+    "market_id": "542538",
+    "question": "Fed decreases interest rates by 25 bps after September 2025 meeting?",
+    "brier_score": 0.30250000000000005,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.5995291650601661
+  },
+  {
+    "market_id": "528974",
+    "question": "No change in Fed interest rates after July 2025 meeting?",
+    "brier_score": 0.30250000000000005,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.7576803889344237
+  },
+  {
+    "market_id": "521836",
+    "question": "No change in Fed interest rates after June 2025 meeting?",
+    "brier_score": 0.30250000000000005,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.6575160933542479
+  },
+  {
+    "market_id": "512324",
+    "question": "No change in Fed interest rates after January 2025 meeting?",
+    "brier_score": 0.16000000000000003,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.06427422489725973
+  },
+  {
+    "market_id": "519778",
+    "question": "No change in Fed interest rates after May 2025 meeting?",
+    "brier_score": 0.20249999999999996,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.218456908364172
+  },
+  {
+    "market_id": "516010",
+    "question": "No change in Fed interest rates after March 2025 meeting?",
+    "brier_score": 0.30250000000000005,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9053132712254038
+  },
+  {
+    "market_id": "516726",
+    "question": "Will 3 Fed rate cuts happen in 2025?",
+    "brier_score": 0.30250000000000005,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9925989567761095
+  },
+  {
+    "market_id": "601697",
+    "question": "Fed decreases interest rates by 50+ bps after January 2026 meeting?",
+    "brier_score": 0.0225,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9809149238641397
+  },
+  {
+    "market_id": "601700",
+    "question": "Fed increases interest rates by 25+ bps after January 2026 meeting?",
+    "brier_score": 0.0225,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.4930131949280895
+  },
+  {
+    "market_id": "570360",
+    "question": "Fed decreases interest rates by 50+ bps after December 2025 meeting?",
+    "brier_score": 0.04000000000000001,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9417946550810427
+  },
+  {
+    "market_id": "570363",
+    "question": "Fed increases interest rates by 25+ bps after December 2025 meeting?",
+    "brier_score": 0.004900000000000001,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.8029995541553647
+  },
+  {
+    "market_id": "553813",
+    "question": "Fed increases interest rates by 25+ bps after October 2025 meeting?",
+    "brier_score": 0.004900000000000001,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.7708209928728094
+  },
+  {
+    "market_id": "601698",
+    "question": "Fed decreases interest rates by 25 bps after January 2026 meeting?",
+    "brier_score": 0.09,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.452146330182045
+  },
+  {
+    "market_id": "542539",
+    "question": "No change in Fed interest rates after September 2025 meeting?",
+    "brier_score": 0.2025,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.4874254794976777
+  },
+  {
+    "market_id": "542540",
+    "question": "Fed increases interest rates by 25+ bps after September 2025 meeting?",
+    "brier_score": 0.010000000000000002,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9186488653543956
+  },
+  {
+    "market_id": "512325",
+    "question": "Fed increases interest rates by 25+ bps after January 2025 meeting?",
+    "brier_score": 0.12249999999999998,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.672527350044084
+  },
+  {
+    "market_id": "553810",
+    "question": "Fed decreases interest rates by 50+ bps after October 2025 meeting?",
+    "brier_score": 0.0625,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.1017063961768825
+  },
+  {
+    "market_id": "511754",
+    "question": "Will Donald Trump be inaugurated?",
+    "brier_score": 0.48999999999999994,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9975704349195585
+  },
+  {
+    "market_id": "680392",
+    "question": "US government shutdown Saturday?",
+    "brier_score": 0.6400000000000001,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9534605892525915
+  },
+  {
+    "market_id": "538932",
+    "question": "Will Zohran Mamdani win the 2025 NYC mayoral election?",
+    "brier_score": 0.00010000000000000018,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.999877397743145
+  },
+  {
+    "market_id": "534189",
+    "question": "Will Lee Jae-myung be elected the next president of South Korea?",
+    "brier_score": 0.12249999999999998,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9997538492126651
+  },
+  {
+    "market_id": "519068",
+    "question": "Will Nicu\u0219or Dan win the Romanian presidential election?",
+    "brier_score": 0.00010000000000000018,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9053923778548345
+  },
+  {
+    "market_id": "529312",
+    "question": "Yoon out as president of South Korea before May?",
+    "brier_score": 0.0025000000000000044,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.4169727097749296
+  },
+  {
+    "market_id": "516769",
+    "question": "Will Mark Carney be the next Canadian Prime Minister?",
+    "brier_score": 0.0625,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.21415900600563292
+  },
+  {
+    "market_id": "514138",
+    "question": "Will Karol Nawrocki be the next President of Poland?",
+    "brier_score": 0.6400000000000001,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9271707225249515
+  },
+  {
+    "market_id": "516792",
+    "question": "Will  Zohran Mamdani win the Democratic Primary for Mayor of New York City?",
+    "brier_score": 0.0025000000000000044,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9999005421848329
+  },
+  {
+    "market_id": "537892",
+    "question": "Trump declassifies UFO files in 2025?",
+    "brier_score": 0.0625,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.8925329487220112
+  },
+  {
+    "market_id": "529278",
+    "question": "Will Frances Fitzgerald win the Irish Presidential Election?",
+    "brier_score": 0.0025000000000000005,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.19958330630245102
+  },
+  {
+    "market_id": "519075",
+    "question": "Will Hunor Kelemen win the Romanian presidential election?",
+    "brier_score": 0.0001,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9986120918900098
+  },
+  {
+    "market_id": "534197",
+    "question": "Will Kim Moon-soo be elected the next president of South Korea?",
+    "brier_score": 0.0025000000000000005,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9999960417168957
+  },
+  {
+    "market_id": "516767",
+    "question": "Will Pierre Poilievre be the next Canadian Prime Minister?",
+    "brier_score": 0.16000000000000003,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9988665339513886
+  },
+  {
+    "market_id": "512246",
+    "question": "Will Austin Scott be the first elected Speaker of the House for the 119th congress?",
+    "brier_score": 0.004900000000000001,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.011457957700258902
+  },
+  {
+    "market_id": "538930",
+    "question": "Will Curtis Sliwa win the 2025 NYC mayoral election?",
+    "brier_score": 0.010000000000000002,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9995407369215072
+  },
+  {
+    "market_id": "512245",
+    "question": "Will Jack Bergman be the first elected Speaker of the House for the 119th congress?",
+    "brier_score": 0.004900000000000001,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9999938749364168
+  },
+  {
+    "market_id": "510319",
+    "question": "Trump ends Ukraine war in first 90 days?",
+    "brier_score": 0.0225,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.5293961488975374
+  },
+  {
+    "market_id": "534220",
+    "question": "Will Lee Jun-seok be elected the next president of South Korea?",
+    "brier_score": 0.09,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9995637029169675
+  },
+  {
+    "market_id": "538931",
+    "question": "Will Jim Walden win the 2025 NYC mayoral election?",
+    "brier_score": 0.0001,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9783754865513687
+  },
+  {
+    "market_id": "507276",
+    "question": "TikTok banned in the US before May 2025?",
+    "brier_score": 0.022500000000000006,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9853609168747424
+  },
+  {
+    "market_id": "635246",
+    "question": "Will d4vd be the #1 searched person on Google this year?",
+    "brier_score": 0.022500000000000006,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.008815805284805935
+  },
+  {
+    "market_id": "537882",
+    "question": "TikTok sale announced in 2025?",
+    "brier_score": 0.022500000000000006,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9897587464613377
+  },
+  {
+    "market_id": "516818",
+    "question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
+    "brier_score": 0.42250000000000004,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9680236815008569
+  },
+  {
+    "market_id": "575171",
+    "question": "Will Tesla launch a driverless Robotaxi service by October 31?",
+    "brier_score": 0.81,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.975379774053268
+  },
+  {
+    "market_id": "582457",
+    "question": "OpenAI browser by October 31?",
+    "brier_score": 0.81,
+    "label": 0,
+    "embedding_pred": 0,
+    "embedding_prob": 0.029218338495414376
+  },
+  {
+    "market_id": "516960",
+    "question": "Will Google have the top AI model on December 31?",
+    "brier_score": 0.42250000000000004,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.5755156928030019
+  },
+  {
+    "market_id": "631216",
+    "question": "Will NVIDIA be the largest company in the world by market cap on November 30?",
+    "brier_score": 0.12249999999999998,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.13358777278691308
+  },
+  {
+    "market_id": "964899",
+    "question": "Will NVIDIA be the largest company in the world by market cap on January 31?",
+    "brier_score": 0.12249999999999998,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9055731440469401
+  },
+  {
+    "market_id": "627795",
+    "question": "Will DraftKings launch a prediction market in 2025? ",
+    "brier_score": 0.12249999999999998,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.46364125968802355
+  },
+  {
+    "market_id": "522080",
+    "question": "Will Kanye launch a coin in February?",
+    "brier_score": 0.42250000000000004,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.8455647196649535
+  },
+  {
+    "market_id": "516824",
+    "question": "Will Tesla be the largest company in the world by market cap on December 31?",
+    "brier_score": 0.0225,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9879840107658684
+  },
+  {
+    "market_id": "548296",
+    "question": "Will Tesla launch a driverless Robotaxi service before July?",
+    "brier_score": 0.0225,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.18632390007540459
+  },
+  {
+    "market_id": "631220",
+    "question": "Will Tesla be the largest company in the world by market cap on November 30?",
+    "brier_score": 0.0225,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.1487406698880843
+  },
+  {
+    "market_id": "516969",
+    "question": "Will Microsoft have the top AI model on December 31?",
+    "brier_score": 0.36,
+    "label": 0,
+    "embedding_pred": 0,
+    "embedding_prob": 0.09964171694873358
+  },
+  {
+    "market_id": "635230",
+    "question": "Will Pope Leo XIV be the #1 searched person on Google this year?",
+    "brier_score": 0.42250000000000004,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.814145871973137
+  },
+  {
+    "market_id": "801289",
+    "question": "Will Meituan have the best AI model at the end of January 2026?",
+    "brier_score": 0.010000000000000002,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.6606179047325274
+  },
+  {
+    "market_id": "801288",
+    "question": "Will Mistral have the best AI model at the end of January 2026?",
+    "brier_score": 0.04000000000000001,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.0230039895144672
+  },
+  {
+    "market_id": "635229",
+    "question": "Will Vladimir Putin be the #1 searched person on Google this year?",
+    "brier_score": 0.04000000000000001,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.6146750358297253
+  },
+  {
+    "market_id": "555826",
+    "question": "Will Artificial Intelligence be TIME's Person of the Year for 2025?",
+    "brier_score": 0.7224999999999999,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9865694186063494
+  },
+  {
+    "market_id": "507305",
+    "question": "Will Paris Saint-Germain win the UEFA Champions League?",
+    "brier_score": 0.09000000000000002,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9312943496315539
+  },
+  {
+    "market_id": "508806",
+    "question": "Will the Indiana Pacers win the Eastern Conference?",
+    "brier_score": 0.42250000000000004,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9999864222561727
+  },
+  {
+    "market_id": "691855",
+    "question": "Will Anthony Joshua win his boxing match against Jake Paul?",
+    "brier_score": 0.022500000000000006,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.993977566304206
+  },
+  {
+    "market_id": "507884",
+    "question": "Will the Oklahoma City Thunder win the 2025 NBA Finals?",
+    "brier_score": 0.0025000000000000044,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9786391910612335
+  },
+  {
+    "market_id": "540234",
+    "question": "Will the Seattle Seahawks win Super Bowl 2026?",
+    "brier_score": 0.6400000000000001,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9151517487154088
+  },
+  {
+    "market_id": "506747",
+    "question": "Liverpool wins the Premier League?",
+    "brier_score": 0.6400000000000001,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9999989564977614
+  },
+  {
+    "market_id": "503322",
+    "question": "Will the Eagles win Super Bowl 2025?",
+    "brier_score": 0.6400000000000001,
+    "label": 0,
+    "embedding_pred": 0,
+    "embedding_prob": 0.4972475413460404
+  },
+  {
+    "market_id": "525410",
+    "question": "Will the Los Angeles Dodgers win the 2025 World Series?",
+    "brier_score": 0.0025000000000000044,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.0161373496518256
+  },
+  {
+    "market_id": "555793",
+    "question": "Will Cardi B perform during the Super Bowl LX halftime show?",
+    "brier_score": 0.7224999999999999,
+    "label": 0,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9105897286086869
+  },
+  {
+    "market_id": "541849",
+    "question": "Will Carlos Alcaraz win the 2025 French Open?",
+    "brier_score": 0.0025000000000000044,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9625826056990229
+  },
+  {
+    "market_id": "507892",
+    "question": "Will the Sacramento Kings win the 2025 NBA Finals?",
+    "brier_score": 0.004900000000000001,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9968336955621365
+  },
+  {
+    "market_id": "507894",
+    "question": "Will the Toronto Raptors win the 2025 NBA Finals?",
+    "brier_score": 0.004900000000000001,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.0197953338757149
+  },
+  {
+    "market_id": "503301",
+    "question": "Will the Panthers win Super Bowl 2025?",
+    "brier_score": 0.0012250000000000002,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.003918099789177952
+  },
+  {
+    "market_id": "507286",
+    "question": "Will Aston Villa win the UEFA Champions League?",
+    "brier_score": 0.004900000000000001,
+    "label": 1,
+    "embedding_pred": 0,
+    "embedding_prob": 0.3629375769721178
+  },
+  {
+    "market_id": "507896",
+    "question": "Will the Washington Wizards win the 2025 NBA Finals?",
+    "brier_score": 0.0025000000000000005,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.98442401911191
+  },
+  {
+    "market_id": "507895",
+    "question": "Will the Utah Jazz win the 2025 NBA Finals?",
+    "brier_score": 0.004900000000000001,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9908902100056981
+  },
+  {
+    "market_id": "503314",
+    "question": "Will the Raiders win Super Bowl 2025?",
+    "brier_score": 0.004900000000000001,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.8939766498076047
+  },
+  {
+    "market_id": "503327",
+    "question": "Will the Titans win Super Bowl 2025?",
+    "brier_score": 0.004900000000000001,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.7797162354673725
+  },
+  {
+    "market_id": "507859",
+    "question": "Will the Charlotte Hornets win the 2025 NBA Finals?",
+    "brier_score": 0.0036,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.9686439699084346
+  },
+  {
+    "market_id": "503320",
+    "question": "Will the Giants win Super Bowl 2025?",
+    "brier_score": 0.0036,
+    "label": 1,
+    "embedding_pred": 1,
+    "embedding_prob": 0.8901520447259402
+  }
+]

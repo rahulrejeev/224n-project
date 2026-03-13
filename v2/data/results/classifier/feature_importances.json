@@ -1,0 +1,78 @@
+[
+  {
+    "feature": "question_count",
+    "coefficient": 1.141145351751245
+  },
+  {
+    "feature": "prob_extremity",
+    "coefficient": 0.8425194900069015
+  },
+  {
+    "feature": "numbered_items",
+    "coefficient": -0.6116520006659844
+  },
+  {
+    "feature": "certainty_count",
+    "coefficient": 0.5087557642321697
+  },
+  {
+    "feature": "numeric_references",
+    "coefficient": 0.4967763454507564
+  },
+  {
+    "feature": "certainty_ratio",
+    "coefficient": -0.46265335558187703
+  },
+  {
+    "feature": "word_count",
+    "coefficient": -0.3365910263777117
+  },
+  {
+    "feature": "bullet_items",
+    "coefficient": 0.25537894666637934
+  },
+  {
+    "feature": "causal_count",
+    "coefficient": -0.22009122417772647
+  },
+  {
+    "feature": "hedge_count",
+    "coefficient": -0.21027370805429765
+  },
+  {
+    "feature": "sentence_count",
+    "coefficient": -0.1653904103287986
+  },
+  {
+    "feature": "avg_sentence_length",
+    "coefficient": -0.1641893417529945
+  },
+  {
+    "feature": "hedge_certainty_ratio",
+    "coefficient": -0.15257424107921266
+  },
+  {
+    "feature": "contrast_count",
+    "coefficient": 0.1450034397847405
+  },
+  {
+    "feature": "evidence_count",
+    "coefficient": -0.12871401926068265
+  },
+  {
+    "feature": "hedge_ratio",
+    "coefficient": -0.12244871669421734
+  },
+  {
+    "feature": "lexical_diversity",
+    "coefficient": -0.06451253143557516
+  },
+  {
+    "feature": "negation_count",
+    "coefficient": 0.02995163360808228
+  },
+  {
+    "feature": "structure_items",
+    "coefficient": -0.01279395359629046
+  }
+]

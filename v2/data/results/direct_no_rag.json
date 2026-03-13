@@ -1,0 +1,1002 @@
+[
+  {
+    "market_id": "686122",
+    "question": "Lighter market cap (FDV) >$1B one day after launch?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.2,
+    "reasoning_trace": "",
+    "raw_response": "0.20",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "556077",
+    "question": "Will lighter perform an airdrop by December 31? ",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.2,
+    "reasoning_trace": "",
+    "raw_response": "0.20",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "556033",
+    "question": "Lighter market cap (FDV) >$2B one day after launch?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.2,
+    "reasoning_trace": "",
+    "raw_response": "0.20",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "1082793",
+    "question": "Will Bitcoin dip to $85,000 in January?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.2,
+    "reasoning_trace": "",
+    "raw_response": "0.20",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "642841",
+    "question": "Will Stable launch a token in 2025?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.65,
+    "reasoning_trace": "",
+    "raw_response": "0.65",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "1082796",
+    "question": "Will Bitcoin dip to $80,000 in January?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.2,
+    "reasoning_trace": "",
+    "raw_response": "0.20",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "638492",
+    "question": "Will edgeX launch a token in 2025?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "929156",
+    "question": "Lighter Airdrop on December 30?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.05,
+    "reasoning_trace": "",
+    "raw_response": "0.05",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "521165",
+    "question": "Will Bitcoin dip to $85,000 by February 28, 2025?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.35,
+    "reasoning_trace": "",
+    "raw_response": "0.35",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "521164",
+    "question": "Will Bitcoin dip to $90,000 by February 28, 2025?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.35,
+    "reasoning_trace": "",
+    "raw_response": "0.35",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "563368",
+    "question": "Will Satoshi move any Bitcoin in 2025?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "516861",
+    "question": "Will Bitcoin reach $1,000,000 by December 31, 2025?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "1082748",
+    "question": "Will Bitcoin reach $150,000 in January?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.08,
+    "reasoning_trace": "",
+    "raw_response": "0.08",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "516863",
+    "question": "Will Bitcoin reach $200,000 by December 31, 2025?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.3,
+    "reasoning_trace": "",
+    "raw_response": "0.30",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "516878",
+    "question": "Will Ethereum hit $5,000 by December 31?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.2,
+    "reasoning_trace": "",
+    "raw_response": "0.20",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "516926",
+    "question": "MicroStrategy sells any Bitcoin in 2025?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "516864",
+    "question": "Will Bitcoin reach $150,000 by December 31, 2025?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.35,
+    "reasoning_trace": "",
+    "raw_response": "0.35",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "618949",
+    "question": "Will Bitcoin reach $200k in October?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "659233",
+    "question": "Will Bitcoin reach $200,000 in November?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.08,
+    "reasoning_trace": "",
+    "raw_response": "0.08",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "1082749",
+    "question": "Will Ethereum reach $6,000 in January?",
+    "category": "crypto",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "601699",
+    "question": "No change in Fed interest rates after January 2026 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "570361",
+    "question": "Fed decreases interest rates by 25 bps after December 2025 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.65,
+    "reasoning_trace": "",
+    "raw_response": "0.65",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "553811",
+    "question": "Fed decreases interest rates by 25 bps after October 2025 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.65,
+    "reasoning_trace": "",
+    "raw_response": "0.65",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "542538",
+    "question": "Fed decreases interest rates by 25 bps after September 2025 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.65,
+    "reasoning_trace": "",
+    "raw_response": "0.65",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "528974",
+    "question": "No change in Fed interest rates after July 2025 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "521836",
+    "question": "No change in Fed interest rates after June 2025 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.25,
+    "reasoning_trace": "",
+    "raw_response": "0.25",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "512324",
+    "question": "No change in Fed interest rates after January 2025 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.65,
+    "reasoning_trace": "",
+    "raw_response": "0.65",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "519778",
+    "question": "No change in Fed interest rates after May 2025 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "516010",
+    "question": "No change in Fed interest rates after March 2025 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.25,
+    "reasoning_trace": "",
+    "raw_response": "0.25",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "516726",
+    "question": "Will 3 Fed rate cuts happen in 2025?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.65,
+    "reasoning_trace": "",
+    "raw_response": "0.65",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "601697",
+    "question": "Fed decreases interest rates by 50+ bps after January 2026 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "601700",
+    "question": "Fed increases interest rates by 25+ bps after January 2026 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "570360",
+    "question": "Fed decreases interest rates by 50+ bps after December 2025 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.2,
+    "reasoning_trace": "",
+    "raw_response": "0.20",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "570363",
+    "question": "Fed increases interest rates by 25+ bps after December 2025 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.2,
+    "reasoning_trace": "",
+    "raw_response": "0.20",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "553813",
+    "question": "Fed increases interest rates by 25+ bps after October 2025 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "601698",
+    "question": "Fed decreases interest rates by 25 bps after January 2026 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.65,
+    "reasoning_trace": "",
+    "raw_response": "0.65",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "542539",
+    "question": "No change in Fed interest rates after September 2025 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "542540",
+    "question": "Fed increases interest rates by 25+ bps after September 2025 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.2,
+    "reasoning_trace": "",
+    "raw_response": "0.20",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "512325",
+    "question": "Fed increases interest rates by 25+ bps after January 2025 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.2,
+    "reasoning_trace": "",
+    "raw_response": "0.20",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "553810",
+    "question": "Fed decreases interest rates by 50+ bps after October 2025 meeting?",
+    "category": "economics",
+    "strategy": "direct_no_rag",
+    "probability": 0.2,
+    "reasoning_trace": "",
+    "raw_response": "0.20",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "511754",
+    "question": "Will Donald Trump be inaugurated?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.85,
+    "reasoning_trace": "",
+    "raw_response": "0.85",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "680392",
+    "question": "US government shutdown Saturday?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.65,
+    "reasoning_trace": "",
+    "raw_response": "0.65",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "538932",
+    "question": "Will Zohran Mamdani win the 2025 NYC mayoral election?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "534189",
+    "question": "Will Lee Jae-myung be elected the next president of South Korea?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.2,
+    "reasoning_trace": "",
+    "raw_response": "0.20",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "519068",
+    "question": "Will Nicu\u0219or Dan win the Romanian presidential election?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.2,
+    "reasoning_trace": "",
+    "raw_response": "0.2",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "529312",
+    "question": "Yoon out as president of South Korea before May?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.1,
+    "reasoning_trace": "",
+    "raw_response": "0.10",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "516769",
+    "question": "Will Mark Carney be the next Canadian Prime Minister?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "514138",
+    "question": "Will Karol Nawrocki be the next President of Poland?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "516792",
+    "question": "Will  Zohran Mamdani win the Democratic Primary for Mayor of New York City?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.06,
+    "reasoning_trace": "",
+    "raw_response": "0.06",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "537892",
+    "question": "Trump declassifies UFO files in 2025?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.2,
+    "reasoning_trace": "",
+    "raw_response": "0.2",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "529278",
+    "question": "Will Frances Fitzgerald win the Irish Presidential Election?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "519075",
+    "question": "Will Hunor Kelemen win the Romanian presidential election?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.06,
+    "reasoning_trace": "",
+    "raw_response": "0.06",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "534197",
+    "question": "Will Kim Moon-soo be elected the next president of South Korea?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.05,
+    "reasoning_trace": "",
+    "raw_response": "0.05",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "516767",
+    "question": "Will Pierre Poilievre be the next Canadian Prime Minister?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.65,
+    "reasoning_trace": "",
+    "raw_response": "0.65",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "512246",
+    "question": "Will Austin Scott be the first elected Speaker of the House for the 119th congress?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.05,
+    "reasoning_trace": "",
+    "raw_response": "0.05",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "538930",
+    "question": "Will Curtis Sliwa win the 2025 NYC mayoral election?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "512245",
+    "question": "Will Jack Bergman be the first elected Speaker of the House for the 119th congress?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.05,
+    "reasoning_trace": "",
+    "raw_response": "0.05",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "510319",
+    "question": "Trump ends Ukraine war in first 90 days?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "534220",
+    "question": "Will Lee Jun-seok be elected the next president of South Korea?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.06,
+    "reasoning_trace": "",
+    "raw_response": "0.06",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "538931",
+    "question": "Will Jim Walden win the 2025 NYC mayoral election?",
+    "category": "politics",
+    "strategy": "direct_no_rag",
+    "probability": 0.05,
+    "reasoning_trace": "",
+    "raw_response": "0.05",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "507276",
+    "question": "TikTok banned in the US before May 2025?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.65,
+    "reasoning_trace": "",
+    "raw_response": "0.65",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "635246",
+    "question": "Will d4vd be the #1 searched person on Google this year?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.01,
+    "reasoning_trace": "",
+    "raw_response": "0.01",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "537882",
+    "question": "TikTok sale announced in 2025?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.6,
+    "reasoning_trace": "",
+    "raw_response": "0.6",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "516818",
+    "question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.2,
+    "reasoning_trace": "",
+    "raw_response": "0.2",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "575171",
+    "question": "Will Tesla launch a driverless Robotaxi service by October 31?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "582457",
+    "question": "OpenAI browser by October 31?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.65,
+    "reasoning_trace": "",
+    "raw_response": "0.65",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "516960",
+    "question": "Will Google have the top AI model on December 31?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.25,
+    "reasoning_trace": "",
+    "raw_response": "0.25",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "631216",
+    "question": "Will NVIDIA be the largest company in the world by market cap on November 30?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "964899",
+    "question": "Will NVIDIA be the largest company in the world by market cap on January 31?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "627795",
+    "question": "Will DraftKings launch a prediction market in 2025? ",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.6,
+    "reasoning_trace": "",
+    "raw_response": "0.6",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "522080",
+    "question": "Will Kanye launch a coin in February?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "516824",
+    "question": "Will Tesla be the largest company in the world by market cap on December 31?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "548296",
+    "question": "Will Tesla launch a driverless Robotaxi service before July?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "631220",
+    "question": "Will Tesla be the largest company in the world by market cap on November 30?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "516969",
+    "question": "Will Microsoft have the top AI model on December 31?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.3,
+    "reasoning_trace": "",
+    "raw_response": "0.3",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "635230",
+    "question": "Will Pope Leo XIV be the #1 searched person on Google this year?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.01,
+    "reasoning_trace": "",
+    "raw_response": "0.01",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "801289",
+    "question": "Will Meituan have the best AI model at the end of January 2026?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "801288",
+    "question": "Will Mistral have the best AI model at the end of January 2026?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "635229",
+    "question": "Will Vladimir Putin be the #1 searched person on Google this year?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.01,
+    "reasoning_trace": "",
+    "raw_response": "0.01",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "555826",
+    "question": "Will Artificial Intelligence be TIME's Person of the Year for 2025?",
+    "category": "science_tech",
+    "strategy": "direct_no_rag",
+    "probability": 0.35,
+    "reasoning_trace": "",
+    "raw_response": "0.35",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "507305",
+    "question": "Will Paris Saint-Germain win the UEFA Champions League?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.18,
+    "reasoning_trace": "",
+    "raw_response": "0.18",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "508806",
+    "question": "Will the Indiana Pacers win the Eastern Conference?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "691855",
+    "question": "Will Anthony Joshua win his boxing match against Jake Paul?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.75,
+    "reasoning_trace": "",
+    "raw_response": "0.75",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "507884",
+    "question": "Will the Oklahoma City Thunder win the 2025 NBA Finals?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.12,
+    "reasoning_trace": "",
+    "raw_response": "0.12",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "540234",
+    "question": "Will the Seattle Seahawks win Super Bowl 2026?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "506747",
+    "question": "Liverpool wins the Premier League?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.25,
+    "reasoning_trace": "",
+    "raw_response": "0.25",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "503322",
+    "question": "Will the Eagles win Super Bowl 2025?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "525410",
+    "question": "Will the Los Angeles Dodgers win the 2025 World Series?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.12,
+    "reasoning_trace": "",
+    "raw_response": "0.12",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "555793",
+    "question": "Will Cardi B perform during the Super Bowl LX halftime show?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.15,
+    "reasoning_trace": "",
+    "raw_response": "0.15",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "541849",
+    "question": "Will Carlos Alcaraz win the 2025 French Open?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.22,
+    "reasoning_trace": "",
+    "raw_response": "0.22",
+    "ground_truth": 1.0
+  },
+  {
+    "market_id": "507892",
+    "question": "Will the Sacramento Kings win the 2025 NBA Finals?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "507894",
+    "question": "Will the Toronto Raptors win the 2025 NBA Finals?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "503301",
+    "question": "Will the Panthers win Super Bowl 2025?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.06,
+    "reasoning_trace": "",
+    "raw_response": "0.06",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "507286",
+    "question": "Will Aston Villa win the UEFA Champions League?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.06,
+    "reasoning_trace": "",
+    "raw_response": "0.06",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "507896",
+    "question": "Will the Washington Wizards win the 2025 NBA Finals?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.05,
+    "reasoning_trace": "",
+    "raw_response": "0.05",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "507895",
+    "question": "Will the Utah Jazz win the 2025 NBA Finals?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "503314",
+    "question": "Will the Raiders win Super Bowl 2025?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.06,
+    "reasoning_trace": "",
+    "raw_response": "0.06",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "503327",
+    "question": "Will the Titans win Super Bowl 2025?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.07,
+    "reasoning_trace": "",
+    "raw_response": "0.07",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "507859",
+    "question": "Will the Charlotte Hornets win the 2025 NBA Finals?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.01,
+    "reasoning_trace": "",
+    "raw_response": "0.01",
+    "ground_truth": 0.0
+  },
+  {
+    "market_id": "503320",
+    "question": "Will the Giants win Super Bowl 2025?",
+    "category": "sports",
+    "strategy": "direct_no_rag",
+    "probability": 0.05,
+    "reasoning_trace": "",
+    "raw_response": "0.05",
+    "ground_truth": 0.0
+  }
+]

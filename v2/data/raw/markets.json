@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "686122",
+    "question": "Lighter market cap (FDV) >$1B one day after launch?",
+    "description": "This market will resolve to \"Yes\" if the Fully Diluted Valuation of Lighter's token is greater than $1,000,000,000 1 day after launch. Otherwise, the market will resolve to \"No.\"\n\nFor the purposes of this market \"locked\" tokens or non-swappable tokens will not be considered a launch.\n\n\"1 day after launch\" is defined as 24 hours after launch. The resolution source for this market is the most liquid price source available. If Lighter doesn't launch a token by December 31, 2025, 11:59 PM ET, this market will resolve to \"No.\"",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2026-01-01T05:00:00Z",
+    "created_at": "2025-11-16T23:37:42.545425Z",
+    "closed_time": "2026-01-03 01:35:37+00",
+    "volume": 55056697.127347,
+    "category": "crypto",
+    "event_title": "Lighter market cap (FDV) one day after launch?",
+    "slug": "lighter-market-cap-fdv-1b-one-day-after-launch"
+  },
+  {
+    "id": "556077",
+    "question": "Will lighter perform an airdrop by December 31? ",
+    "description": "This market will resolve to \"Yes\" if Ligher launches a token and performs an airdrop by December 31, 2025, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market \"locked\" tokens or non-swappable tokens will not suffice to resolve this market to \"Yes\". Airdrops of NFTs will not qualify.\n\nThe primary resolution source for this market is on-chain information and official information from Lighter, however a consensus of credible reporting will also be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-12-31T00:00:00Z",
+    "created_at": "2025-06-26T19:29:18.11733Z",
+    "closed_time": "2025-12-30 09:19:35+00",
+    "volume": 26021665.1755,
+    "category": "crypto",
+    "event_title": "Lighter airdrop by...?",
+    "slug": "will-lighter-perform-an-airdrop-by-december-31"
+  },
+  {
+    "id": "556033",
+    "question": "Lighter market cap (FDV) >$2B one day after launch?",
+    "description": "This market will resolve to \"Yes\" if the Fully Diluted Valuation of Lighter's token is greater than $2,000,000,000 1 day after launch. Otherwise, the market will resolve to \"No.\"\n\nFor the purposes of this market \"locked\" tokens or non-swappable tokens will not be considered a launch.\n\n\"1 day after launch\" is defined as 24 hours after launch. The resolution source for this market is the most liquid price source available. If Lighter doesn't launch a token by December 31, 2025, 11:59 PM ET, this market will resolve to \"No.\"",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-12-31T00:00:00Z",
+    "created_at": "2025-06-26T19:08:10.754146Z",
+    "closed_time": "2026-01-03 08:30:07+00",
+    "volume": 25086666.676263,
+    "category": "crypto",
+    "event_title": "Lighter market cap (FDV) one day after launch?",
+    "slug": "lighter-market-cap-fdv-2b-one-day-after-launch-332"
+  },
+  {
+    "id": "1082793",
+    "question": "Will Bitcoin dip to $85,000 in January?",
+    "description": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for BTC/USDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final Low price equal to or lower than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT Low prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2026-02-01T05:00:00Z",
+    "created_at": "2026-01-01T19:17:50.811713Z",
+    "closed_time": "2026-01-29 17:52:40+00",
+    "volume": 8583813.346589,
+    "category": "crypto",
+    "event_title": "What price will Bitcoin hit in January?",
+    "slug": "will-bitcoin-dip-to-85k-in-january-2026"
+  },
+  {
+    "id": "642841",
+    "question": "Will Stable launch a token in 2025?",
+    "description": "This market will resolve to \"Yes\" if Stable officially launches a token by December 31, 2025, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nThe token must be actively and publicly transferable and tradable. Announcements alone do not qualify\n\nThe primary resolution source for this market will be information from Stable (https://www.stable.xyz/), however a consensus of credible reporting will also be used.\n",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2026-01-01T05:00:00Z",
+    "created_at": "2025-10-21T18:33:33.045818Z",
+    "closed_time": "2025-12-08 20:53:47+00",
+    "volume": 8477043.897253,
+    "category": "crypto",
+    "event_title": "Will Stable launch a token in 2025?",
+    "slug": "will-stable-launch-a-token-in-2025"
+  },
+  {
+    "id": "1082796",
+    "question": "Will Bitcoin dip to $80,000 in January?",
+    "description": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for BTC/USDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final Low price equal to or lower than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT Low prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2026-02-01T05:00:00Z",
+    "created_at": "2026-01-01T19:17:51.662997Z",
+    "closed_time": "2026-01-31 19:51:54+00",
+    "volume": 6752276.849259,
+    "category": "crypto",
+    "event_title": "What price will Bitcoin hit in January?",
+    "slug": "will-bitcoin-dip-to-80k-in-january-2026"
+  },
+  {
+    "id": "638492",
+    "question": "Will edgeX launch a token in 2025?",
+    "description": "This market will resolve to \"Yes\" if EdgeX officially launches a token by December 31, 2025, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nThe token must be actively and publicly transferable and tradable. Announcements alone do not qualify\n\nThe primary resolution source for this market will be information from EdgeX (https://www.edgex.exchange/en), however a consensus of credible reporting will also be used.\n",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2026-01-01T05:00:00Z",
+    "created_at": "2025-10-17T16:14:58.795372Z",
+    "closed_time": "2026-01-03 00:36:49+00",
+    "volume": 6533516.768918,
+    "category": "crypto",
+    "event_title": "Will edgeX launch a token in 2025?",
+    "slug": "will-edgex-launch-a-token-in-2025"
+  },
+  {
+    "id": "929156",
+    "question": "Lighter Airdrop on December 30?",
+    "description": "This market will resolve according to the next date Lighter performs an airdrop on. \n\nIf Lighter launches a memecoin and performs an airdrop of that token within this market's timeframe, it will qualify for a \"Yes\" resolution.\n\nFor the purposes of this market \"locked\" tokens or non-swappable tokens will not suffice to resolve this market to \"Yes\". Airdrops of NFTs will not qualify.\n\nThe primary resolution source for this market is on-chain information and official information from Lighter, however a consensus of credible reporting will also be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-12-31T00:00:00Z",
+    "created_at": "2025-12-13T20:00:12.790582Z",
+    "closed_time": "2025-12-30 10:26:23+00",
+    "volume": 5242579.930738,
+    "category": "crypto",
+    "event_title": "What day will the Lighter airdrop be?",
+    "slug": "lighter-airdrop-on-december-30"
+  },
+  {
+    "id": "521165",
+    "question": "Will Bitcoin dip to $85,000 by February 28, 2025?",
+    "description": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for Bitcoin (BTCUSDT) between February 1, 2025, 00:00 and February 28, 2025, 23:59 in the ET timezone has a final \"Low\" price of $85,000 or lower. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTCUSDT \"Low\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTCUSDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-02-28T12:00:00Z",
+    "created_at": "2025-01-31T16:51:41.703854Z",
+    "closed_time": "2025-02-26 22:20:22+00",
+    "volume": 4737626.787572,
+    "category": "crypto",
+    "event_title": "What price will Bitcoin hit in February?",
+    "slug": "will-bitcoin-dip-to-85000-by-february-28-2025"
+  },
+  {
+    "id": "521164",
+    "question": "Will Bitcoin dip to $90,000 by February 28, 2025?",
+    "description": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for Bitcoin (BTCUSDT) between February 1, 2025, 00:00 and February 28, 2025, 23:59 in the ET timezone has a final \"Low\" price of $90,000 or lower. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTCUSDT \"Low\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTCUSDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-02-28T12:00:00Z",
+    "created_at": "2025-01-31T16:51:41.322015Z",
+    "closed_time": "2025-02-25 10:43:03+00",
+    "volume": 4420019.415421,
+    "category": "crypto",
+    "event_title": "What price will Bitcoin hit in February?",
+    "slug": "will-bitcoin-dip-to-90000-by-february-28-2025"
+  },
+  {
+    "id": "563368",
+    "question": "Will Satoshi move any Bitcoin in 2025?",
+    "description": "This market will resolve to \u201cYes\u201d if any wallet labeled as belonging to Satoshi Nakamoto on Arkham\u2019s Intel Explorer shows an \u201cOutflow\u201d or \u201cSwaps\u201d transaction before December 31, 2025, 11:59 PM ET. Otherwise, this market will resolve to \u201cNo.\u201d\n\nThe resolution source for this market is Arkham\u2019s Intel Explorer, specifically the entity page for Satoshi Nakamoto available at https://intel.arkm.com/explorer/entity/satoshi-nakamoto\n\nIf Arkham becomes permanently unavailable, this market will resolve based on a consensus of credible sources.\n\n\n",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-12-31T00:00:00Z",
+    "created_at": "2025-07-14T15:33:12.339647Z",
+    "closed_time": "2026-01-01 08:27:53+00",
+    "volume": 44180791.509037,
+    "category": "crypto",
+    "event_title": "Will Satoshi move any Bitcoin by ___?",
+    "slug": "will-satoshi-move-any-bitcoin-in-2025"
+  },
+  {
+    "id": "516861",
+    "question": "Will Bitcoin reach $1,000,000 by December 31, 2025?",
+    "description": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for Bitcoin (BTCUSDT) between December 30, 2024, 20:00 and December 31, 2025, 23:59 in the ET timezone has a final \"High\" price of $1,000,000 or higher. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTCUSDT \"High\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTCUSDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-12-31T12:00:00Z",
+    "created_at": "2024-12-30T20:41:14.977618Z",
+    "closed_time": "2026-01-01 07:20:31+00",
+    "volume": 31394607.518008,
+    "category": "crypto",
+    "event_title": "What price will Bitcoin hit in 2025?",
+    "slug": "will-bitcoin-reach-1000000-by-december-31-2025"
+  },
+  {
+    "id": "1082748",
+    "question": "Will Bitcoin reach $150,000 in January?",
+    "description": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for BTC/USDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final High price equal to or greater than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT High prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2026-02-01T05:00:00Z",
+    "created_at": "2026-01-01T19:17:42.086698Z",
+    "closed_time": "2026-02-01 07:48:00+00",
+    "volume": 26660909.268647,
+    "category": "crypto",
+    "event_title": "What price will Bitcoin hit in January?",
+    "slug": "will-bitcoin-reach-150k-in-january-2026"
+  },
+  {
+    "id": "516863",
+    "question": "Will Bitcoin reach $200,000 by December 31, 2025?",
+    "description": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for Bitcoin (BTCUSDT) between December 30, 2024, 20:00 and December 31, 2025, 23:59 in the ET timezone has a final \"High\" price of $200,000 or higher. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTCUSDT \"High\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTCUSDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-12-31T12:00:00Z",
+    "created_at": "2024-12-30T20:43:40.292689Z",
+    "closed_time": "2026-01-01 07:16:21+00",
+    "volume": 19275707.736605,
+    "category": "crypto",
+    "event_title": "What price will Bitcoin hit in 2025?",
+    "slug": "will-bitcoin-reach-200000-by-december-31-2025"
+  },
+  {
+    "id": "516878",
+    "question": "Will Ethereum hit $5,000 by December 31?",
+    "description": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for Ethereum (ETHUSDT) between December 30, 2024, 21:00 and December 31, 2025, 23:59 in the ET timezone has a final \"High\" price of $5,000.00 or higher. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the ETHUSDT \"High\" prices available at https://www.binance.com/en/trade/ETH_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance ETHUSDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-12-31T12:00:00Z",
+    "created_at": "2024-12-30T21:11:24.320452Z",
+    "closed_time": "2026-01-01 07:18:23+00",
+    "volume": 18467737.400303,
+    "category": "crypto",
+    "event_title": "What price will Ethereum hit in 2025?",
+    "slug": "will-ethereum-hit-5000-by-december-31-796-376"
+  },
+  {
+    "id": "516926",
+    "question": "MicroStrategy sells any Bitcoin in 2025?",
+    "description": "This market will resolve to \"Yes\" if MicroStrategy sells any of its Bitcoin by December 31, 2025, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nThe primary resolution source for this market will be information from MSTR and on-chain data, however a consensus of credible reporting will also be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-12-31T12:00:00Z",
+    "created_at": "2024-12-31T16:02:33.362936Z",
+    "closed_time": "2026-01-05 04:22:25+00",
+    "volume": 17976157.529867,
+    "category": "crypto",
+    "event_title": "MicroStrategy sells any Bitcoin by ___ ?",
+    "slug": "microstrategy-sell-any-bitcoin-in-2025"
+  },
+  {
+    "id": "516864",
+    "question": "Will Bitcoin reach $150,000 by December 31, 2025?",
+    "description": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for Bitcoin (BTCUSDT) between December 30, 2024, 20:00 and December 31, 2025, 23:59 in the ET timezone has a final \"High\" price of $150,000 or higher. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTCUSDT \"High\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTCUSDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-12-31T12:00:00Z",
+    "created_at": "2024-12-30T20:44:03.025659Z",
+    "closed_time": "2026-01-01 07:20:27+00",
+    "volume": 16414060.383217,
+    "category": "crypto",
+    "event_title": "What price will Bitcoin hit in 2025?",
+    "slug": "will-bitcoin-reach-150000-by-december-31-2025-188"
+  },
+  {
+    "id": "618949",
+    "question": "Will Bitcoin reach $200k in October?",
+    "description": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for Bitcoin (BTC/USDT) during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final \"High\" price equal to or greater than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"High\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-11-01T04:00:00Z",
+    "created_at": "2025-10-01T08:07:14.382343Z",
+    "closed_time": "2025-11-01 06:06:20+00",
+    "volume": 15617197.1584,
+    "category": "crypto",
+    "event_title": "What price will Bitcoin hit in October?",
+    "slug": "will-bitcoin-reach-200k-in-october"
+  },
+  {
+    "id": "659233",
+    "question": "Will Bitcoin reach $200,000 in November?",
+    "description": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for BTC/USDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final High price equal to or greater than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT High prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-12-01T05:00:00Z",
+    "created_at": "2025-11-01T01:10:01.076086Z",
+    "closed_time": "2025-12-01 07:22:48+00",
+    "volume": 13588620.834388,
+    "category": "crypto",
+    "event_title": "What price will Bitcoin hit in November?",
+    "slug": "will-bitcoin-reach-200k-in-november-2025"
+  },
+  {
+    "id": "1082749",
+    "question": "Will Ethereum reach $6,000 in January?",
+    "description": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for ETH/USDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final High price equal to or greater than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the ETH/USDT High prices available at https://www.binance.com/en/trade/ETH_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance ETH/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2026-02-01T05:00:00Z",
+    "created_at": "2026-01-01T19:17:42.307199Z",
+    "closed_time": "2026-02-01 07:46:58+00",
+    "volume": 13219840.034141,
+    "category": "crypto",
+    "event_title": "What price will Ethereum hit in January?",
+    "slug": "will-ethereum-reach-6000-in-january-2026"
+  },
+  {
+    "id": "601699",
+    "question": "No change in Fed interest rates after January 2026 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's January 2026 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for January 27 - 28, 2026 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their January meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2026-01-28T00:00:00Z",
+    "created_at": "2025-09-17T16:22:38.693526Z",
+    "closed_time": "2026-01-28 22:52:08+00",
+    "volume": 106767096.072298,
+    "category": "economics",
+    "event_title": "Fed decision in January?",
+    "slug": "no-change-in-fed-interest-rates-after-january-2026-meeting"
+  },
+  {
+    "id": "570361",
+    "question": "Fed decreases interest rates by 25 bps after December 2025 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's December 2025 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for December 9 - 10, 2025 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their December meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-12-10T00:00:00Z",
+    "created_at": "2025-07-31T19:28:08.60674Z",
+    "closed_time": "2025-12-10 22:16:48+00",
+    "volume": 54634506.683355,
+    "category": "economics",
+    "event_title": "Fed decision in December?",
+    "slug": "fed-decreases-interest-rates-by-25-bps-after-december-2025-meeting"
+  },
+  {
+    "id": "553811",
+    "question": "Fed decreases interest rates by 25 bps after October 2025 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's October 2025 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for October 28 - 29, 2025 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their October meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-10-29T12:00:00Z",
+    "created_at": "2025-06-19T16:29:55.048359Z",
+    "closed_time": "2025-10-29 21:15:21+00",
+    "volume": 51626217.76071,
+    "category": "economics",
+    "event_title": "Fed decision in October?",
+    "slug": "fed-decreases-interest-rates-by-25-bps-after-october-2025-meeting"
+  },
+  {
+    "id": "542538",
+    "question": "Fed decreases interest rates by 25 bps after September 2025 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's September 2025 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for September 16 - 17, 2025 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their September meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-09-17T12:00:00Z",
+    "created_at": "2025-05-07T21:42:50.306627Z",
+    "closed_time": "2025-09-17 21:08:44+00",
+    "volume": 36329925.673244,
+    "category": "economics",
+    "event_title": "Fed decision in September?",
+    "slug": "fed-decreases-interest-rates-by-25-bps-after-september-2025-meeting"
+  },
+  {
+    "id": "528974",
+    "question": "No change in Fed interest rates after July 2025 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's July 2025 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for July 29 - 30, 2025 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their July meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-07-30T12:00:00Z",
+    "created_at": "2025-03-19T19:32:16.594619Z",
+    "closed_time": "2025-07-30 21:10:09+00",
+    "volume": 28670116.640169,
+    "category": "economics",
+    "event_title": "Fed decision in July?",
+    "slug": "no-change-in-fed-interest-rates-after-july-2025-meeting"
+  },
+  {
+    "id": "521836",
+    "question": "No change in Fed interest rates after June 2025 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's June 2025 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for June 17 - 18, 2025 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their June meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-06-18T12:00:00Z",
+    "created_at": "2025-02-04T21:57:45.490441Z",
+    "closed_time": "2025-06-18 21:18:38+00",
+    "volume": 28071372.791282,
+    "category": "economics",
+    "event_title": "Fed decision in June?",
+    "slug": "no-change-in-fed-interest-rates-after-june-2025-meeting"
+  },
+  {
+    "id": "512324",
+    "question": "No change in Fed interest rates after January 2025 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to \u201cYes\u201d if following the Federal Reserve's January 2025 meeting the upper bound of the target federal funds rate is exactly the same as the level it was prior to the meeting (namely it increased 0 bps). Otherwise, it will resolve to \u201cNo\u201d.\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for January 30 - 31, 2025 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their January meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-01-29T12:00:00Z",
+    "created_at": "2024-11-07T21:20:49.045919Z",
+    "closed_time": "2025-01-29 23:03:08+00",
+    "volume": 21033386.279391,
+    "category": "economics",
+    "event_title": "Fed decision in January?",
+    "slug": "no-change-in-fed-interest-rates-after-january-2025-meeting"
+  },
+  {
+    "id": "519778",
+    "question": "No change in Fed interest rates after May 2025 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's May 2025 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for May 6 - 7, 2025 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their May meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-05-07T12:00:00Z",
+    "created_at": "2025-01-23T19:07:41.675536Z",
+    "closed_time": "2025-05-07 21:17:32+00",
+    "volume": 20629387.641397,
+    "category": "economics",
+    "event_title": "Fed decision in May?",
+    "slug": "no-change-in-fed-interest-rates-after-may-2025-meeting"
+  },
+  {
+    "id": "516010",
+    "question": "No change in Fed interest rates after March 2025 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to \u201cYes\u201d if following the Federal Reserve's March 2025 meeting the upper bound of the target federal funds rate is exactly the same as the level it was prior to the meeting (namely it increased 0 bps). Otherwise, it will resolve to \u201cNo\u201d.\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for March 18 - 19, 2025 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their March meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-03-19T12:00:00Z",
+    "created_at": "2024-12-18T20:02:35.317348Z",
+    "closed_time": "2025-03-19 21:31:51+00",
+    "volume": 17161804.938166,
+    "category": "economics",
+    "event_title": "Fed decision in March?",
+    "slug": "no-change-in-fed-interest-rates-after-march-2025-meeting"
+  },
+  {
+    "id": "516726",
+    "question": "Will 3 Fed rate cuts happen in 2025?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to \u201cYes\u201d if the there are exactly 3 cuts of 25 basis points by the Fed's December meeting (including any cuts made during Dec meeting). Otherwise, this market will resolve to \u201cNo.\u201d\n\nThis market may resolve to \"Yes\" immediately after the statement from the Fed's December 2025 meeting has been released if there has been exactly 3 rate cuts by then.\n\nNote that cuts between 1-24 bps (inclusive) will also be considered 1 rate cut.\n\nFor example, if the FED cuts rates by 50 bps after a meeting, it would be considered 2 cuts (of 25 bps each). If there are 4 or more rate cuts at any point before this market's resolution date, this market will resolve to \"No\".\n\nThe resolution source for this market will be FOMC statements after meetings scheduled in 2025 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm. The level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-12-10T12:00:00Z",
+    "created_at": "2024-12-29T19:57:11.618587Z",
+    "closed_time": "2025-12-10 22:16:50+00",
+    "volume": 3568731.458998,
+    "category": "economics",
+    "event_title": "How many Fed rate cuts in 2025?",
+    "slug": "will-3-fed-rate-cuts-happen-in-2025"
+  },
+  {
+    "id": "601697",
+    "question": "Fed decreases interest rates by 50+ bps after January 2026 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's January 2026 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for January 27 - 28, 2026 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their January meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2026-01-28T00:00:00Z",
+    "created_at": "2025-09-17T16:22:35.837625Z",
+    "closed_time": "2026-01-28 22:53:04+00",
+    "volume": 235065166.637259,
+    "category": "economics",
+    "event_title": "Fed decision in January?",
+    "slug": "fed-decreases-interest-rates-by-50-bps-after-january-2026-meeting"
+  },
+  {
+    "id": "601700",
+    "question": "Fed increases interest rates by 25+ bps after January 2026 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's January 2026 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for January 27 - 28, 2026 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their January meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2026-01-28T00:00:00Z",
+    "created_at": "2025-09-17T16:22:39.874792Z",
+    "closed_time": "2026-01-28 23:04:04+00",
+    "volume": 216455743.153891,
+    "category": "economics",
+    "event_title": "Fed decision in January?",
+    "slug": "fed-increases-interest-rates-by-25-bps-after-january-2026-meeting"
+  },
+  {
+    "id": "570360",
+    "question": "Fed decreases interest rates by 50+ bps after December 2025 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's December 2025 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for December 9 - 10, 2025 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their December meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-12-10T00:00:00Z",
+    "created_at": "2025-07-31T19:28:08.091057Z",
+    "closed_time": "2025-12-10 22:17:52+00",
+    "volume": 161574382.129451,
+    "category": "economics",
+    "event_title": "Fed decision in December?",
+    "slug": "fed-decreases-interest-rates-by-50-bps-after-december-2025-meeting"
+  },
+  {
+    "id": "570363",
+    "question": "Fed increases interest rates by 25+ bps after December 2025 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's December 2025 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for December 9 - 10, 2025 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their December meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-12-10T00:00:00Z",
+    "created_at": "2025-07-31T19:28:09.607045Z",
+    "closed_time": "2025-12-10 22:18:48+00",
+    "volume": 133173605.453166,
+    "category": "economics",
+    "event_title": "Fed decision in December?",
+    "slug": "fed-increases-interest-rates-by-25-bps-after-december-2025-meeting"
+  },
+  {
+    "id": "553813",
+    "question": "Fed increases interest rates by 25+ bps after October 2025 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's October 2025 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for October 28 - 29, 2025 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their October meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-10-29T12:00:00Z",
+    "created_at": "2025-06-19T16:29:55.888034Z",
+    "closed_time": "2025-10-31 03:33:31+00",
+    "volume": 102216689.131463,
+    "category": "economics",
+    "event_title": "Fed decision in October?",
+    "slug": "fed-increases-interest-rates-by-25-bps-after-october-2025-meeting"
+  },
+  {
+    "id": "601698",
+    "question": "Fed decreases interest rates by 25 bps after January 2026 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's January 2026 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for January 27 - 28, 2026 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their January meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2026-01-28T00:00:00Z",
+    "created_at": "2025-09-17T16:22:37.437037Z",
+    "closed_time": "2026-01-28 22:54:06+00",
+    "volume": 101211542.667667,
+    "category": "economics",
+    "event_title": "Fed decision in January?",
+    "slug": "fed-decreases-interest-rates-by-25-bps-after-january-2026-meeting"
+  },
+  {
+    "id": "542539",
+    "question": "No change in Fed interest rates after September 2025 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's September 2025 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for September 16 - 17, 2025 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their September meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-09-17T12:00:00Z",
+    "created_at": "2025-05-07T21:42:51.193297Z",
+    "closed_time": "2025-09-17 21:27:42+00",
+    "volume": 67368762.49652,
+    "category": "economics",
+    "event_title": "Fed decision in September?",
+    "slug": "no-change-in-fed-interest-rates-after-september-2025-meeting"
+  },
+  {
+    "id": "542540",
+    "question": "Fed increases interest rates by 25+ bps after September 2025 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's September 2025 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for September 16 - 17, 2025 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their September meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-09-17T12:00:00Z",
+    "created_at": "2025-05-07T21:42:51.90672Z",
+    "closed_time": "2025-09-17 21:26:38+00",
+    "volume": 67002488.50419,
+    "category": "economics",
+    "event_title": "Fed decision in September?",
+    "slug": "fed-increases-interest-rates-by-25-bps-after-september-2025-meeting"
+  },
+  {
+    "id": "512325",
+    "question": "Fed increases interest rates by 25+ bps after January 2025 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to \u201cYes\u201d if following the Federal Reserve's January 2025 meeting the upper bound of the target federal funds rate is increased by 1 or more basis points above the level it was prior to the meeting. Otherwise, it will resolve to \u201cNo\u201d.\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for January 30 - 31, 2025 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their January meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-01-29T12:00:00Z",
+    "created_at": "2024-11-07T21:23:20.91687Z",
+    "closed_time": "2025-01-29 22:53:00+00",
+    "volume": 56978076.059909,
+    "category": "economics",
+    "event_title": "Fed decision in January?",
+    "slug": "fed-increases-interest-rates-by-25-bps-after-january-2025-meeting"
+  },
+  {
+    "id": "553810",
+    "question": "Fed decreases interest rates by 50+ bps after October 2025 meeting?",
+    "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal fund range are made by the Federal Open Market Committee (FOMC) meetings.\n\nThis market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's October 2025 meeting.\n\nIf the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)\n\nThe resolution source for this market is the FOMC\u2019s statement after its meeting scheduled for October 28 - 29, 2025 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.\n\nThe level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.\n\nThis market may resolve as soon as the FOMC\u2019s statement for their October meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the \"No change\" bracket.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-10-29T12:00:00Z",
+    "created_at": "2025-06-19T16:29:54.616584Z",
+    "closed_time": "2025-10-29 21:16:17+00",
+    "volume": 52589989.131546,
+    "category": "economics",
+    "event_title": "Fed decision in October?",
+    "slug": "fed-decreases-interest-rates-by-50-bps-after-october-2025-meeting"
+  },
+  {
+    "id": "511754",
+    "question": "Will Donald Trump be inaugurated?",
+    "description": "This market will resolve to \"Yes\" if Donald J. Trump is inaugurated as President of the United States. Otherwise, this market will resolve to \"No\".\n\nInauguration day is currently scheduled for January 20, 2025. If inauguration day is delayed, this market will remain open until someone has been inaugurated. If no one has been inaugurated by January 31, 2025, 11:59 PM ET, this market will resolve to \"No\". \n\nThe primary resolution source for this market will be information from the US government, however a consensus of credible reporting will also be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-01-20T12:00:00Z",
+    "created_at": "2024-11-01T20:59:58.040376Z",
+    "closed_time": "2025-01-20 22:51:36+00",
+    "volume": 400409526.886835,
+    "category": "politics",
+    "event_title": "Who will be inaugurated as President? ",
+    "slug": "will-donald-trump-be-inaugurated"
+  },
+  {
+    "id": "680392",
+    "question": "US government shutdown Saturday?",
+    "description": "This market will resolve to \u201cYes\u201d if the U.S. Office of Personnel Management (OPM) announces another federal government shutdown due to a lapse in appropriations by January 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nPartial shutdowns count as shutdowns; announcements of office closures due to holidays or inclement weather do not qualify as a shutdown.\n\nThe resolution source for this market will be OPM\u2019s Operating Status page (https://www.opm.gov/policy-data-oversight/snow-dismissal-procedures/current-status/).",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2026-01-31T00:00:00Z",
+    "created_at": "2025-11-13T14:57:42.410551Z",
+    "closed_time": "2026-02-04 00:35:28+00",
+    "volume": 157296576.448084,
+    "category": "politics",
+    "event_title": "US government shutdown Saturday?",
+    "slug": "will-there-be-another-us-government-shutdown-by-january-31"
+  },
+  {
+    "id": "538932",
+    "question": "Will Zohran Mamdani win the 2025 NYC mayoral election?",
+    "description": "The 2025 New York City mayoral election will be held on November 4, 2025, to elect the mayor of New York City.\n\nThis market will resolve according to the candidate that wins the election.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race for the same candidate, this market will resolve based on official certification.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-11-04T12:00:00Z",
+    "created_at": "2025-04-22T15:32:27.448351Z",
+    "closed_time": "2025-11-05 05:44:47+00",
+    "volume": 143254859.334333,
+    "category": "politics",
+    "event_title": "New York City Mayoral Election",
+    "slug": "will-zohran-mamdani-win-the-2025-nyc-mayoral-election"
+  },
+  {
+    "id": "534189",
+    "question": "Will Lee Jae-myung be elected the next president of South Korea?",
+    "description": "South Korean presidential elections will occur on or before June 3, 2025 following the impeachment of Yoon Suk Yeol.\n\nThis market will resolve according to the next elected president of South Korea following this election.\n\nAny interim/acting President will not count toward the resolution of this market.\n\nIf no next President of South Korea is elected by February 28, 2026, 11:59 PM ET this market will resolve to \"Other\".\n\nThe primary resolution source for this market will be official information from the Government of South Korea, however a consensus of credible reporting may also be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-06-03T12:00:00Z",
+    "created_at": "2025-04-04T18:45:41.286988Z",
+    "closed_time": "2025-06-03 21:33:32+00",
+    "volume": 88035547.447225,
+    "category": "politics",
+    "event_title": "Next president of South Korea?",
+    "slug": "will-lee-jae-myung-be-elected-the-next-president-of-south-korea"
+  },
+  {
+    "id": "519068",
+    "question": "Will Nicu\u0219or Dan win the Romanian presidential election?",
+    "description": "The first round of the Romanian presidential election, originally held on November 24, 2024, was annulled by the Constitutional Court. On January 16, Romania's coalition government approved a re-run of the presidential election. It is scheduled for May 4, with a second round on May 18, if no candidate receives an absolute majority of the vote (see: https://www.reuters.com/world/europe/romania-confirms-date-tightens-rules-presidential-election-rerun-2025-01-16/).\n\nThis market will resolve to the individual who wins the next Romanian presidential election including any potential second round.\n\nThis market is inclusive of any election which results in the selection of the next Romanian President. For example, if Romania decides to recertify the results of the November 2024 election, this market would resolve accordingly.\n\nIf the result of this election isn't known by December 31, 2025, 11:59 PM ET, the market group will resolve to \"Other\".\n\nThis market will resolve based on the result of the election as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the Romanian Government, specifically the Permanent Electoral Authority (https://www.roaep.ro/prezentare/).\n",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-12-31T12:00:00Z",
+    "created_at": "2025-01-17T21:29:03.998361Z",
+    "closed_time": "2025-05-19 04:09:33+00",
+    "volume": 50991003.196931,
+    "category": "politics",
+    "event_title": "Romania Presidential Election Winner",
+    "slug": "romania-presidential-election-winner-will-nicuor-dan-win-the-romanian-presidential-election"
+  },
+  {
+    "id": "529312",
+    "question": "Yoon out as president of South Korea before May?",
+    "description": "This market will resolve to \u201cYes\u201d if Yoon Suk Yeol ceases to be the President of South Korea for any period of time between March 20 and April 30, 2025, 11:59 PM ET. Otherwise, this market will resolve to \u201cNo\u201d.\n\nIf Yoon Suk Yeol is impeached by the National Assembly, however the Constitutional Court does not uphold the impeachment by this market's end date, it will not count toward a \"Yes\" resolution.\n\nFor this market to resolve to \"Yes\" Yoon Suk Yeol must have actually ceased to be President of South Korea before this market's end date; an announcement that Yoon will resign at a later time will not count.\n\nThe resolution source for this market will be a consensus of credible reporting.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-04-30T12:00:00Z",
+    "created_at": "2025-03-20T20:52:30.649344Z",
+    "closed_time": "2025-04-08 00:31:41+00",
+    "volume": 40212917.298398,
+    "category": "politics",
+    "event_title": "Yoon out as president of South Korea before May?",
+    "slug": "yoon-out-as-president-of-south-korea-before-may"
+  },
+  {
+    "id": "516769",
+    "question": "Will Mark Carney be the next Canadian Prime Minister?",
+    "description": "The next Canadian federal election will take place on or before October 20, 2025, to elect members of the House of Commons to the 45th Canadian Parliament.\n\nThis market will resolve to \"Yes\" if Mark Carney is the next Prime Minister of Canada following the election. Otherwise, this market will resolve to \"No.\"\n\nAny interim/caretaker Prime Minister will not count toward the resolution of this market. If no next Prime Minister of Canada is instated by December 31, of 2025, 11:59 PM ET this market will resolve to \"No.\"\n\nThe primary resolution source for this market will be official information from the Government of Canada, however a consensus of credible reporting may also be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-04-28T12:00:00Z",
+    "created_at": "2024-12-30T06:34:08.44261Z",
+    "closed_time": "2025-04-30 19:37:50+00",
+    "volume": 36416000.185007,
+    "category": "politics",
+    "event_title": "Next Prime Minister of Canada after the election?",
+    "slug": "will-mark-carney-be-the-next-canadian-prime-minister"
+  },
+  {
+    "id": "514138",
+    "question": "Will Karol Nawrocki be the next President of Poland?",
+    "description": "Presidential elections will be held in Poland in May, 2025. If no candidate receives a majority in the first round, a second round will be held.\n\nThis market will resolve to \"Yes\" if Karol Nawrocki wins this election. Otherwise, this market will resolve to \"No\".\n\nThis market includes any potential second round. If the result of this election isn't known by July 31, 2025, 11:59 PM ET, the market will resolve to \"No\".\n\nThis market will resolve solely based off the first official announcement of the winner of the election from the Polish government, specifically the National Electoral Commission (Pa\u0144stwowa Komisja Wyborcza, PKW) (https://www.pkw.gov.pl/).\n",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-05-18T12:00:00Z",
+    "created_at": "2024-11-26T15:44:20.868949Z",
+    "closed_time": "2025-06-02 08:55:12+00",
+    "volume": 31735999.949038,
+    "category": "politics",
+    "event_title": "Poland Presidential Election",
+    "slug": "will-karol-nawrocki-be-the-next-president-of-poland"
+  },
+  {
+    "id": "516792",
+    "question": "Will  Zohran Mamdani win the Democratic Primary for Mayor of New York City?",
+    "description": "The Democratic Primary for Mayor of New York City is scheduled for June 24, 2025.  \n\nThis market will resolve to \u201cYes\u201d if Zohran Mamdani wins the 2025 Democratic Primary for Mayor of New York City. Otherwise, this market will resolve to \u201cNo\u201d.\n\nIf no 2025 Democratic Primary for the Mayor of New York City takes place this market will resolve to \u201cNo\u201d.\n\nThe resolution source for this market will be the first announcement of the results from the Democratic Primary, however an overwhelming consensus of credible reporting may suffice.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-06-24T12:00:00Z",
+    "created_at": "2024-12-30T09:31:17.263449Z",
+    "closed_time": "2025-06-28 04:52:34+00",
+    "volume": 17848349.233334,
+    "category": "politics",
+    "event_title": "Who will win Dem nomination for NYC Mayor?",
+    "slug": "will-zohran-mamdani-win-the-democratic-primary-for-mayor-of-new-york-city"
+  },
+  {
+    "id": "537892",
+    "question": "Trump declassifies UFO files in 2025?",
+    "description": "This market will resolve to \"Yes\" if the Trump administration declassifies any previously classified files pertaining to extraterrestrial life and/or unexplained arial phenomena by December 31, 2025, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nAnnouncements of declassifications that are not implemented within this market's timeframe will not count.\n\nThe primary resolution source for declassification will be official information from the government of the United States, however a consensus of credible reporting will also be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-12-31T12:00:00Z",
+    "created_at": "2025-04-17T21:46:01.668012Z",
+    "closed_time": "2025-12-10 00:27:58+00",
+    "volume": 16680240.903723,
+    "category": "politics",
+    "event_title": "Trump declassifies UFO files in 2025?",
+    "slug": "trump-declassifies-ufo-files-in-2025"
+  },
+  {
+    "id": "529278",
+    "question": "Will Frances Fitzgerald win the Irish Presidential Election?",
+    "description": "The 2025 Irish presidential election must take place by Tuesday, 11 November 2025.\n\nThis market will resolve to the individual who wins the next Irish presidential election.\n\nIf the result of this election isn't known by February 28, 2026, 11:59 PM ET, the market group will resolve to \"Other\".\n\nThis market will resolve based on the result of the election as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the he Irish Government, specifically the Electoral Commission (An Coimisi\u00fan Toghch\u00e1in (see: https://www.electoralcommission.ie/).",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-11-11T12:00:00Z",
+    "created_at": "2025-03-20T19:34:21.094698Z",
+    "closed_time": "2025-10-25 21:53:33+00",
+    "volume": 115067178.333268,
+    "category": "politics",
+    "event_title": "Ireland Presidential Election",
+    "slug": "will-frances-fitzgerald-win-the-irish-presidential-election"
+  },
+  {
+    "id": "519075",
+    "question": "Will Hunor Kelemen win the Romanian presidential election?",
+    "description": "The first round of the Romanian presidential election, originally held on November 24, 2024, was annulled by the Constitutional Court. On January 16, Romania's coalition government approved a re-run of the presidential election. It is scheduled for May 4, with a second round on May 18, if no candidate receives an absolute majority of the vote (see: https://www.reuters.com/world/europe/romania-confirms-date-tightens-rules-presidential-election-rerun-2025-01-16/).\n\nThis market will resolve to the individual who wins the next Romanian presidential election including any potential second round.\n\nThis market is inclusive of any election which results in the selection of the next Romanian President. For example, if Romania decides to recertify the results of the November 2024 election, this market would resolve accordingly.\n\nIf the result of this election isn't known by December 31, 2025, 11:59 PM ET, the market group will resolve to \"Other\".\n\nThis market will resolve based on the result of the election as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the Romanian Government, specifically the Permanent Electoral Authority (https://www.roaep.ro/prezentare/).\n",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-12-31T12:00:00Z",
+    "created_at": "2025-01-17T21:29:06.381245Z",
+    "closed_time": "2025-05-19 05:38:37+00",
+    "volume": 80897096.543524,
+    "category": "politics",
+    "event_title": "Romania Presidential Election Winner",
+    "slug": "romania-presidential-election-winner-will-hunor-kelemen-win-the-romanian-presidential-election"
+  },
+  {
+    "id": "534197",
+    "question": "Will Kim Moon-soo be elected the next president of South Korea?",
+    "description": "South Korean presidential elections will occur on or before June 3, 2025 following the impeachment of Yoon Suk Yeol.\n\nThis market will resolve according to the next elected president of South Korea following this election.\n\nAny interim/acting President will not count toward the resolution of this market.\n\nIf no next President of South Korea is elected by February 28, 2026, 11:59 PM ET this market will resolve to \"Other\".\n\nThe primary resolution source for this market will be official information from the Government of South Korea, however a consensus of credible reporting may also be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-06-03T12:00:00Z",
+    "created_at": "2025-04-04T18:45:45.439869Z",
+    "closed_time": "2025-06-03 21:49:12+00",
+    "volume": 73197949.803466,
+    "category": "politics",
+    "event_title": "Next president of South Korea?",
+    "slug": "will-kim-moon-soo-be-elected-the-next-president-of-south-korea"
+  },
+  {
+    "id": "516767",
+    "question": "Will Pierre Poilievre be the next Canadian Prime Minister?",
+    "description": "The next Canadian federal election will take place on or before October 20, 2025, to elect members of the House of Commons to the 45th Canadian Parliament.\n\nThis market will resolve to \"Yes\" if Pierre Poilievre is the next Prime Minister of Canada following the election. Otherwise, this market will resolve to \"No.\"\n\nAny interim/caretaker Prime Minister will not count toward the resolution of this market. If no next Prime Minister of Canada is instated by December 31, 2025, 11:59 PM ET this market will resolve to \"No.\"\n\nThe primary resolution source for this market will be official information from the Government of Canada, however a consensus of credible reporting may also be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-04-28T12:00:00Z",
+    "created_at": "2024-12-30T06:30:06.032869Z",
+    "closed_time": "2025-04-30 11:29:47+00",
+    "volume": 67376035.838465,
+    "category": "politics",
+    "event_title": "Next Prime Minister of Canada after the election?",
+    "slug": "will-pierre-poilievre-be-the-next-canadian-prime-minister"
+  },
+  {
+    "id": "512246",
+    "question": "Will Austin Scott be the first elected Speaker of the House for the 119th congress?",
+    "description": "This market will resolve to \"Yes\" if Austin Scott becomes the first-elected Speaker of the House in the 119th United States Congress. Otherwise, this market will resolve to \"No\".\n\nAny individual elected to be, appointed to be, or serving as Speaker pro tempore in the 119th congress will have no bearing on the resolution of this market. Only the first-elected Speaker of the House will count toward the resolution of this market.\n\nIf the election for the first Speaker for the 119th Congress is not finalized by June 30, 2025, 11:59 PM ET, this market will resolve to \"No\".\n\nThe primary resolution source for this market will be official information from the government of the United States of America (ex: https://www.speaker.gov/, https://www.house.gov/), however credible reporting may be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-06-30T12:00:00Z",
+    "created_at": "2024-11-06T22:47:25.949244Z",
+    "closed_time": "2025-01-03 23:22:49+00",
+    "volume": 67258993.77656,
+    "category": "politics",
+    "event_title": "Who will be the Speaker of the House?",
+    "slug": "will-austin-scott-be-the-first-elected-speaker-of-the-house-for-the-119th-congress"
+  },
+  {
+    "id": "538930",
+    "question": "Will Curtis Sliwa win the 2025 NYC mayoral election?",
+    "description": "The 2025 New York City mayoral election will be held on November 4, 2025, to elect the mayor of New York City.\n\nThis market will resolve according to the candidate that wins the election.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race for the same candidate, this market will resolve based on official certification.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-11-04T12:00:00Z",
+    "created_at": "2025-04-22T15:32:26.763399Z",
+    "closed_time": "2025-11-05 06:13:17+00",
+    "volume": 60402049.764981,
+    "category": "politics",
+    "event_title": "New York City Mayoral Election",
+    "slug": "will-curtis-sliwa-win-the-2025-nyc-mayoral-election"
+  },
+  {
+    "id": "512245",
+    "question": "Will Jack Bergman be the first elected Speaker of the House for the 119th congress?",
+    "description": "This market will resolve to \"Yes\" if Jack Bergman becomes the first-elected Speaker of the House in the 119th United States Congress. Otherwise, this market will resolve to \"No\".\n\nAny individual elected to be, appointed to be, or serving as Speaker pro tempore in the 119th congress will have no bearing on the resolution of this market. Only the first-elected Speaker of the House will count toward the resolution of this market.\n\nIf the election for the first Speaker for the 119th Congress is not finalized by June 30, 2025, 11:59 PM ET, this market will resolve to \"No\".\n\nThe primary resolution source for this market will be official information from the government of the United States of America (ex: https://www.speaker.gov/, https://www.house.gov/), however credible reporting may be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-06-30T12:00:00Z",
+    "created_at": "2024-11-06T22:46:16.163597Z",
+    "closed_time": "2025-01-03 23:17:21+00",
+    "volume": 58633495.646624,
+    "category": "politics",
+    "event_title": "Who will be the Speaker of the House?",
+    "slug": "will-jack-bergman-be-the-first-elected-speaker-of-the-house-for-the-119th-congress"
+  },
+  {
+    "id": "510319",
+    "question": "Trump ends Ukraine war in first 90 days?",
+    "description": "This market will resolve to \"Yes\" if both of the following two conditions are met:\n\n1) Donald J. Trump wins the 2024 US Presidential election.\n\n2) An armistice, ceasefire, or negotiated settlement is announced by both Ukraine and Russia regarding the ongoing war in Ukraine at any point between the Associated Press calling the election for Donald Trump, and April 19, 2025, 11:59 PM ET. \n\nOtherwise, this market will resolve to \"No\".\n\nIf Trump loses the 2024 US Presidential election, this market will immediately resolve to \"No\". The resolution source for Trump winning the presidency is the Associated Press, Fox News, and NBC. This portion of the market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race for the same candidate by the inauguration date (January 20, 2025) this market will resolve based on who is inaugurated.\n\nTo count toward the resolution of this market, an armistice, ceasefire, and/or negotiated settlement must be indicative of at least the temporary end of the Ukraine-Russia military conflict, must pertain to all theaters of military conflict between the two countries, and be declared through official channels by both countries. The specific date that such an agreement will take effect is not relevant to the resolution of this market. The only requirement is that the agreement must be announced within this market's specified timeframe.\n\nThis market will resolve based on the first announcement of such an armistice, ceasefire, and/or negotiated settlement. If it is first announced before this market's timeframe, this market will immediately resolve to \"No\".\n",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-04-20T12:00:00Z",
+    "created_at": "2024-10-21T18:09:12.014074Z",
+    "closed_time": "2025-04-24 00:57:31+00",
+    "volume": 56491984.2956951,
+    "category": "politics",
+    "event_title": "Trump ends Ukraine war in first 90 days?",
+    "slug": "trump-wins-ends-ukraine-war-in-90-days"
+  },
+  {
+    "id": "534220",
+    "question": "Will Lee Jun-seok be elected the next president of South Korea?",
+    "description": "South Korean presidential elections will occur on or before June 3, 2025 following the impeachment of Yoon Suk Yeol.\n\nThis market will resolve according to the next elected president of South Korea following this election.\n\nAny interim/acting President will not count toward the resolution of this market.\n\nIf no next President of South Korea is elected by February 28, 2026, 11:59 PM ET this market will resolve to \"Other\".\n\nThe primary resolution source for this market will be official information from the Government of South Korea, however a consensus of credible reporting may also be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-06-03T12:00:00Z",
+    "created_at": "2025-04-04T18:49:58.76058Z",
+    "closed_time": "2025-06-03 21:54:36+00",
+    "volume": 51905307.266619,
+    "category": "politics",
+    "event_title": "Next president of South Korea?",
+    "slug": "will-lee-jun-seok-be-elected-the-next-president-of-south-korea"
+  },
+  {
+    "id": "538931",
+    "question": "Will Jim Walden win the 2025 NYC mayoral election?",
+    "description": "The 2025 New York City mayoral election will be held on November 4, 2025, to elect the mayor of New York City.\n\nThis market will resolve according to the candidate that wins the election.\n\nThe resolution source for this market is the Associated Press, Fox News, and NBC. This market will resolve once all three sources call the race for the same candidate. If all three sources haven\u2019t called the race for the same candidate, this market will resolve based on official certification.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-11-04T12:00:00Z",
+    "created_at": "2025-04-22T15:32:27.10571Z",
+    "closed_time": "2025-11-05 06:14:21+00",
+    "volume": 49207581.601009,
+    "category": "politics",
+    "event_title": "New York City Mayoral Election",
+    "slug": "will-jim-walden-win-the-2025-nyc-mayoral-election"
+  },
+  {
+    "id": "507276",
+    "question": "TikTok banned in the US before May 2025?",
+    "description": "This market will resolve to \"Yes\" if the TikTok app is banned for download and/or use by the majority of Americans in the United States by April 30, 2025, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor this market to resolve to \"Yes\", a ban mandated by US federal law, policy, or the court system must have gone into effect (as defined above) within the above-stated timeframe.\n\nIf TikTok is sold to another entity in such a way that it comes into compliance with U.S. laws and regulations this market will resolve to \"No\". \n\nThe primary resolution source for this market will be information from the US federal government, however a consensus of credible reporting will also be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-04-30T12:00:00Z",
+    "created_at": "2024-09-17T14:54:44.751998Z",
+    "closed_time": "2025-01-22 00:31:19+00",
+    "volume": 119653357.735965,
+    "category": "science_tech",
+    "event_title": "TikTok banned in the US before May 2025?",
+    "slug": "tiktok-banned-in-the-us-before-may-2025"
+  },
+  {
+    "id": "635246",
+    "question": "Will d4vd be the #1 searched person on Google this year?",
+    "description": "This market will resolve according to the individual ranked #1 in Google\u2019s official Year in Search list for 2025, published on Google\u2019s Year in Search hub.\n\nThe authoritative location is trends.withgoogle.com/year-in-search/\n (navigate: Global \u2192 Trending \u2192 People), where the 2025 page will appear once released (as the 2024 page currently shows the Global \u201cPeople\u201d ranking).\n\nThis market may resolve as soon as the official 2025 data is released for the specified timeframe. If none of the listed options is ranked #1 in the respective list or if Google does not release the 2025 Year in Search by March 31, 2026, 11:59 PM ET, this market will resolve to \u201cOther.\u201d",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-12-31T00:00:00Z",
+    "created_at": "2025-10-13T21:09:36.733286Z",
+    "closed_time": "2025-12-08 01:42:01+00",
+    "volume": 13950282.417654,
+    "category": "science_tech",
+    "event_title": "#1 Searched Person on Google this year?",
+    "slug": "will-d4vd-be-the-1-searched-person-on-google-this-year"
+  },
+  {
+    "id": "537882",
+    "question": "TikTok sale announced in 2025?",
+    "description": "This market will resolve to \u201cYes\u201d if ByteDance announces their intention to sell TikTok by December 31, 2025, 11:59 PM ET. Otherwise this market will resolve to \u201cNo\u201d.\n\nA public announcement of the intention to sell TikTok will qualify even if a sale has not been finalized. This includes any formal declaration made by ByteDance or its authorized representatives regarding their plans to sell or transfer ownership of TikTok.\n\nThe primary resolution source for this market will be official information from ByteDance. However, a consensus of credible reporting may also be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-12-31T12:00:00Z",
+    "created_at": "2025-04-17T20:51:12.008686Z",
+    "closed_time": "2025-12-26 00:35:43+00",
+    "volume": 9671895.18163,
+    "category": "science_tech",
+    "event_title": "TikTok sale announced by...?",
+    "slug": "tiktok-sale-announced-in-2025-386-821-248"
+  },
+  {
+    "id": "516818",
+    "question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
+    "description": "This market will resolve to \"Yes\" if Nvidia is the largest company in the world by market cap on December 31, 2025, as of market close. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market will be a consensus of credible reporting.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-12-31T12:00:00Z",
+    "created_at": "2024-12-30T16:40:34.475787Z",
+    "closed_time": "2026-01-01 01:11:41+00",
+    "volume": 9158406.645494,
+    "category": "science_tech",
+    "event_title": "Largest Company end of 2025?",
+    "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-2025"
+  },
+  {
+    "id": "575171",
+    "question": "Will Tesla launch a driverless Robotaxi service by October 31?",
+    "description": "This market will resolve to \u201cYes\u201d if Tesla publicly launches a fully driverless taxi service by October 31, 11:59 PM ET. Otherwise, it will resolve to \u201cNo.\u201d\n\nAny service that allows a member of the general public to summon and ride in a Tesla vehicle operating without any human\u2014onboard or remote\u2014actively controlling the vehicle will count. A human may be present in the vehicle or monitoring remotely for emergency intervention, but they must not be physically positioned to take control (for example, no safety driver in the driver\u2019s seat) and must not actively steer, brake, accelerate, or otherwise drive the car under normal operation.\n\nA program that is restricted to Tesla employees, invite-only testers, closed-beta participants, factory self-delivery features, or the mere release of Full Self-Driving software for private owner-drivers will not qualify. Regulatory permits or approvals, press demonstrations, and prototype unveilings without live public ridership likewise will not count toward resolution.\n",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-10-31T00:00:00Z",
+    "created_at": "2025-08-12T16:00:48.064563Z",
+    "closed_time": "2025-09-11 00:28:31+00",
+    "volume": 6604477.871118,
+    "category": "science_tech",
+    "event_title": "Will Tesla launch a driverless Robotaxi service by October 31?",
+    "slug": "will-tesla-launch-a-driverless-robotaxi-service-by-october-31"
+  },
+  {
+    "id": "582457",
+    "question": "OpenAI browser by October 31?",
+    "description": "This market will resolve to \"Yes\" if OpenAI publicly releases a standalone web browser that is intended for general web browsing and is available for use by the public in at least one country or region by October 31, 2025, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor this market to resolve to \"Yes,\" such a browser must be launched and publicly accessible, including via open beta or open rolling free waitlist signups. A closed beta or any form of private access will not suffice. The release must be clearly defined and publicly announced by OpenAI as being accessible to the general public.\n\nBrowser extensions, plugins, or integrations within third-party browsers do not count; it must be a standalone browser application.\n\nThe primary resolution source will be official announcements from OpenAI. If there is ambiguity, a consensus of credible reporting will be used.\n",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-10-31T00:00:00Z",
+    "created_at": "2025-08-27T21:13:46.255963Z",
+    "closed_time": "2025-10-21 19:34:53+00",
+    "volume": 5507335.100411,
+    "category": "science_tech",
+    "event_title": "OpenAI browser by October 31?",
+    "slug": "openai-browser-by-october-31"
+  },
+  {
+    "id": "516960",
+    "question": "Will Google have the top AI model on December 31?",
+    "description": "This market will resolve to \"Yes\" if any model owned by Google has the highest arena score based off the Chatbot Arena LLM Leaderboard (https://lmarena.ai/leaderboard/text) when the table under the \"Leaderboard\" tab is checked on December 31, 2025, 12:00 PM ET. Otherwise, this market will resolve to \"No\".\n\nIf two models are tied for the top arena score at this market's check time, resolution will be based on whichever company's name, as it is described in this market group, comes first in alphabetical order (e.g. if both were tied, \"Google\" would resolve to \"Yes\", and \"xAI\" would resolve to \"No\")\n\nThe resolution source for this market is the Chatbot Arena LLM Leaderboard found at https://lmarena.ai/. If this resolution source is unavailable at check time, this market will remain open until the leaderboard comes back online and resolve based on the first check after it becomes available. If it becomes permanently unavailable, this market will resolve based on another resolution source.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-12-31T12:00:00Z",
+    "created_at": "2024-12-31T19:50:52.220468Z",
+    "closed_time": "2025-12-31 20:37:59+00",
+    "volume": 4201493.278586,
+    "category": "science_tech",
+    "event_title": "Which company has best AI model end of 2025?",
+    "slug": "which-company-has-best-ai-model-end-of-2025"
+  },
+  {
+    "id": "631216",
+    "question": "Will NVIDIA be the largest company in the world by market cap on November 30?",
+    "description": "This market will resolve to the largest company in the world by market cap on November 30, 2025, as of market close.\n\nThe resolution source for this market will be a consensus of credible reporting.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-11-30T00:00:00Z",
+    "created_at": "2025-10-10T21:05:49.021095Z",
+    "closed_time": "2025-11-30 23:11:54+00",
+    "volume": 3314817.60185,
+    "category": "science_tech",
+    "event_title": "Largest Company end of November?",
+    "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-november-30"
+  },
+  {
+    "id": "964899",
+    "question": "Will NVIDIA be the largest company in the world by market cap on January 31?",
+    "description": "This market will resolve to the largest company in the world by market cap on January 31, 2026, as of market close.\n\nThe resolution source for this market will be a consensus of credible reporting.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2026-01-31T00:00:00Z",
+    "created_at": "2025-12-18T18:10:58.986589Z",
+    "closed_time": "2026-01-31 10:16:06+00",
+    "volume": 2568732.623559,
+    "category": "science_tech",
+    "event_title": "Largest Company end of January?",
+    "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-january-31-985"
+  },
+  {
+    "id": "627795",
+    "question": "Will DraftKings launch a prediction market in 2025? ",
+    "description": "This market resolves to \"Yes\" if DraftKings makes at least one prediction market live and accessible to users on their U.S. platform in any U.S. state by December 31, 2025, 11:59 PM ET. Otherwise, it resolves to \"No.\"\n\nA \u201cprediction market\u201d refers to a tradable binary contract on a future event that is executed on an exchange venue (e.g., a CFTC-regulated Designated Contract Market) and offered on inside DraftKings\u2019 U.S. site/app. Whitelabeling with a partner DCM via an FCM or other integration will qualify however fixed-odds sportsbook bets and fantasy contests do not qualify. Announcements alone do not qualify; the product must be operational.\n\nThe resolution's source will be a consensus of credible reporting.  \n",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-12-31T00:00:00Z",
+    "created_at": "2025-10-08T20:27:44.562391Z",
+    "closed_time": "2025-12-19 15:20:04+00",
+    "volume": 2159776.36297,
+    "category": "science_tech",
+    "event_title": "Will DraftKings launch a prediction market in 2025? ",
+    "slug": "will-draftkings-launch-a-prediction-market-in-2025"
+  },
+  {
+    "id": "522080",
+    "question": "Will Kanye launch a coin in February?",
+    "description": "Kanye is currently crashing out (https://x.com/kanyewest/status/1887837266703417817). \n\nThis market will resolve to \"Yes\" if Kanye West officially launches a token by February 28, 2025, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nOnly tokens which are confirmed to have been launched by Kanye West, either through posts from official social media channels, or otherwise confirmed by public statements will qualify.\n\nThe resolution source will be a consensus of credible reporting.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-02-28T12:00:00Z",
+    "created_at": "2025-02-07T14:01:01.741824Z",
+    "closed_time": "2025-03-01 08:00:23+00",
+    "volume": 27507326.472995,
+    "category": "science_tech",
+    "event_title": "Will Kanye launch a coin in February?",
+    "slug": "will-kanye-launch-a-coin-in-february"
+  },
+  {
+    "id": "516824",
+    "question": "Will Tesla be the largest company in the world by market cap on December 31?",
+    "description": "This market will resolve to \"Yes\" if Tesla is the largest company in the world by market cap on December 31, 2025, as of market close. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market will be a consensus of credible reporting.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-12-31T12:00:00Z",
+    "created_at": "2024-12-30T16:44:55.11916Z",
+    "closed_time": "2026-01-01 01:12:47+00",
+    "volume": 12050070.052878,
+    "category": "science_tech",
+    "event_title": "Largest Company end of 2025?",
+    "slug": "will-tesla-be-the-largest-company-in-the-world-by-market-cap-on-december-31"
+  },
+  {
+    "id": "548296",
+    "question": "Will Tesla launch a driverless Robotaxi service before July?",
+    "description": "This market will resolve to \u201cYes\u201d if Tesla publicly launches a fully driverless taxi service by June 30, 11:59 PM ET. Otherwise, it will resolve to \u201cNo.\u201d\n\nAny service that allows a member of the general public to summon and ride in a Tesla vehicle operating without any human\u2014onboard or remote\u2014actively controlling the vehicle will count. A human may be present in the vehicle or monitoring remotely for emergency intervention, but they must not be physically positioned to take control (for example, no safety driver in the driver\u2019s seat) and must not actively steer, brake, accelerate, or otherwise drive the car under normal operation.\n\nA program that is restricted to Tesla employees, invite-only testers, closed-beta participants, factory self-delivery features, or the mere release of Full Self-Driving software for private owner-drivers will not qualify. Regulatory permits or approvals, press demonstrations, and prototype unveilings without live public ridership likewise will not count toward resolution.\n\nThis market\u2019s resolution source will be a consensus of credible reporting.\n",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-06-30T12:00:00Z",
+    "created_at": "2025-05-29T19:59:35.24326Z",
+    "closed_time": "2025-07-05 00:27:12+00",
+    "volume": 11890598.366776,
+    "category": "science_tech",
+    "event_title": "Will Tesla launch a driverless Robotaxi service before July?",
+    "slug": "will-tesla-launch-a-driverless-robtotaxi-service-before-july"
+  },
+  {
+    "id": "631220",
+    "question": "Will Tesla be the largest company in the world by market cap on November 30?",
+    "description": "This market will resolve to the largest company in the world by market cap on November 30, 2025, as of market close.\n\nThe resolution source for this market will be a consensus of credible reporting.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-11-30T00:00:00Z",
+    "created_at": "2025-10-10T21:05:51.051361Z",
+    "closed_time": "2025-12-01 01:04:14+00",
+    "volume": 11637679.639845,
+    "category": "science_tech",
+    "event_title": "Largest Company end of November?",
+    "slug": "will-tesla-be-the-largest-company-in-the-world-by-market-cap-on-november-30"
+  },
+  {
+    "id": "516969",
+    "question": "Will Microsoft have the top AI model on December 31?",
+    "description": "This market will resolve to \"Yes\" if any model owned by Company C has the highest arena score based off the Chatbot Arena LLM Leaderboard (https://lmarena.ai/) when the table under the \"Leaderboard\" tab is checked on December 31, 2025, 12:00 PM ET. Otherwise, this market will resolve to \"No\".\n\nThis market may be updated in the future to replace Company C with the name of another company.\n\nIf two models are tied for the top arena score at this market's check time, resolution will be based on whichever company's name, as it is described in this market group, comes first in alphabetical order (e.g. if both were tied, \"Google\" would resolve to \"Yes\", and \"xAI\" would resolve to \"No\")\n\nThe resolution source for this market is the Chatbot Arena LLM Leaderboard found at https://lmarena.ai/. If this resolution source is unavailable at check time, this market will remain open until the leaderboard comes back online and resolve based on the first check after it becomes available. If it becomes permanently unavailable, this market will resolve based on another resolution source.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-12-31T12:00:00Z",
+    "created_at": "2024-12-31T20:01:02.861184Z",
+    "closed_time": "2025-12-31 20:44:55+00",
+    "volume": 8697440.388086,
+    "category": "science_tech",
+    "event_title": "Which company has best AI model end of 2025?",
+    "slug": "will-microsoft-have-the-top-ai-model-on-december-31"
+  },
+  {
+    "id": "635230",
+    "question": "Will Pope Leo XIV be the #1 searched person on Google this year?",
+    "description": "This market will resolve according to the individual ranked #1 in Google\u2019s official Year in Search list for 2025, published on Google\u2019s Year in Search hub.\n\nThe authoritative location is trends.withgoogle.com/year-in-search/\n (navigate: Global \u2192 Trending \u2192 People), where the 2025 page will appear once released (as the 2024 page currently shows the Global \u201cPeople\u201d ranking).\n\nThis market may resolve as soon as the official 2025 data is released for the specified timeframe. If none of the listed options is ranked #1 in the respective list or if Google does not release the 2025 Year in Search by March 31, 2026, 11:59 PM ET, this market will resolve to \u201cOther.\u201d",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-12-31T00:00:00Z",
+    "created_at": "2025-10-13T21:09:28.72777Z",
+    "closed_time": "2025-12-04 07:25:53+00",
+    "volume": 7533509.09764,
+    "category": "science_tech",
+    "event_title": "#1 Searched Person on Google this year?",
+    "slug": "will-pope-leo-xiv-be-the-1-searched-person-on-google-this-year"
+  },
+  {
+    "id": "801289",
+    "question": "Will Meituan have the best AI model at the end of January 2026?",
+    "description": "This market will resolve according to the company which owns the model which has the highest arena score based off the Chatbot Arena LLM Leaderboard (https://lmarena.ai/) when the table under the \"Leaderboard\" tab is checked on January 31, 2026, 12:00 PM ET.\n\nResults from the \"Arena Score\" section on the Leaderboard tab of https://lmarena.ai/leaderboard/text with the style control off will be used to resolve this market.\n\nIf two models are tied for the highest arena score at this market's check time, resolution will be based on whichever company's name, as it is described in this market group, comes first in alphabetical order (e.g., if both were tied, \"Google\" would resolve to \"Yes\", and \"xAI\" would resolve to \"No\")\n\nThe resolution source for this market is the Chatbot Arena LLM Leaderboard found at https://lmarena.ai/. If this resolution source is unavailable at check time, this market will remain open until the leaderboard comes back online and resolve based on the first check after it becomes available. If it becomes permanently unavailable, this market will resolve based on another resolution source.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2026-01-31T00:00:00Z",
+    "created_at": "2025-12-02T21:13:15.705735Z",
+    "closed_time": "2026-01-31 20:54:52+00",
+    "volume": 7527608.300541,
+    "category": "science_tech",
+    "event_title": "Which company has the best AI model end of January?",
+    "slug": "will-meituan-have-the-best-ai-model-at-the-end-of-january-2026"
+  },
+  {
+    "id": "801288",
+    "question": "Will Mistral have the best AI model at the end of January 2026?",
+    "description": "This market will resolve according to the company which owns the model which has the highest arena score based off the Chatbot Arena LLM Leaderboard (https://lmarena.ai/) when the table under the \"Leaderboard\" tab is checked on January 31, 2026, 12:00 PM ET.\n\nResults from the \"Arena Score\" section on the Leaderboard tab of https://lmarena.ai/leaderboard/text with the style control off will be used to resolve this market.\n\nIf two models are tied for the highest arena score at this market's check time, resolution will be based on whichever company's name, as it is described in this market group, comes first in alphabetical order (e.g., if both were tied, \"Google\" would resolve to \"Yes\", and \"xAI\" would resolve to \"No\")\n\nThe resolution source for this market is the Chatbot Arena LLM Leaderboard found at https://lmarena.ai/. If this resolution source is unavailable at check time, this market will remain open until the leaderboard comes back online and resolve based on the first check after it becomes available. If it becomes permanently unavailable, this market will resolve based on another resolution source.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2026-01-31T00:00:00Z",
+    "created_at": "2025-12-02T21:13:15.098752Z",
+    "closed_time": "2026-01-31 21:20:24+00",
+    "volume": 7300705.855094,
+    "category": "science_tech",
+    "event_title": "Which company has the best AI model end of January?",
+    "slug": "will-mistral-have-the-best-ai-model-at-the-end-of-january-2026"
+  },
+  {
+    "id": "635229",
+    "question": "Will Vladimir Putin be the #1 searched person on Google this year?",
+    "description": "This market will resolve according to the individual ranked #1 in Google\u2019s official Year in Search list for 2025, published on Google\u2019s Year in Search hub.\n\nThe authoritative location is trends.withgoogle.com/year-in-search/\n (navigate: Global \u2192 Trending \u2192 People), where the 2025 page will appear once released (as the 2024 page currently shows the Global \u201cPeople\u201d ranking).\n\nThis market may resolve as soon as the official 2025 data is released for the specified timeframe. If none of the listed options is ranked #1 in the respective list or if Google does not release the 2025 Year in Search by March 31, 2026, 11:59 PM ET, this market will resolve to \u201cOther.\u201d",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-12-31T00:00:00Z",
+    "created_at": "2025-10-13T21:09:27.869781Z",
+    "closed_time": "2025-12-04 07:31:47+00",
+    "volume": 7248122.509011,
+    "category": "science_tech",
+    "event_title": "#1 Searched Person on Google this year?",
+    "slug": "will-vladimir-putin-be-the-1-searched-person-on-google-this-year"
+  },
+  {
+    "id": "555826",
+    "question": "Will Artificial Intelligence be TIME's Person of the Year for 2025?",
+    "description": "If listed person/thing is named as TIME's Person of the Year for 2025, this market will resolve to \"Yes\". Otherwise, this market will resolve to \"No\".\n\nThis market will resolve to \"Yes\" if listed person is named TIME's Person of the Year either alone or in conjunction with any other person or thing which is not named in this market, so long as the term is explicitly named. \n\nFor example, if the Person of the Year is \"Donald Trump and the MAGA movement\", this would qualify to resolve this market to \u201cTrump\u201d. However if the Person of the Year is \"The MAGA movement\", this would not qualify to resolve this market to \u201cTrump\u201d regardless of whether Trump is depicted on the cover. \n\nIf two or more people or things which are named in this market are named TIME's Person of the Year, this market will resolve in favor of whichever person or thing is listed first. For example if TIME's Person of the Year is \u201cJoe Biden and Kamala Harris\u201d, the market for Joe Biden would resolve to \u201cYes\u201d and the market for Kamala Harris would resolve to \u201cNo\u201d. \n\nThis market will resolve based on Time's cover. Other Time webpages which differ from the cover will not be considered.\n\nThis market can resolve after the 2025 TIME's Person of the Year is announced by TIME magazine. If for any reason the 2025 TIME's Person of the Year is not announced by January 31, 2026 11:59 PM ET, this market will resolve to \"No\".\n\nNote: this event is mutually exclusive.\n\n",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-12-31T12:00:00Z",
+    "created_at": "2025-06-25T22:21:33.01365Z",
+    "closed_time": "2025-12-11 17:50:41+00",
+    "volume": 6960359.244157,
+    "category": "science_tech",
+    "event_title": "Time 2025 Person of the Year",
+    "slug": "will-artificial-intelligence-be-times-person-of-the-year-for-2025"
+  },
+  {
+    "id": "507305",
+    "question": "Will Paris Saint-Germain win the UEFA Champions League?",
+    "description": "This market will resolve to \u201cYes\u201d if Paris Saint-Germain wins the 2024-25 UEFA Champions League. Otherwise, this market will resolve to \u201cNo\u201d.\n\nIf at any point it becomes impossible for this team to win the 2024-2025 UEFA Champions League based on the rules of the tournament (e.g. they are eliminated), this market will resolve immediately to \u201cNo\u201d.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-05-31T12:00:00Z",
+    "created_at": "2024-09-17T17:30:16.770942Z",
+    "closed_time": "2025-05-31 23:58:38+00",
+    "volume": 51320576.4557441,
+    "category": "sports",
+    "event_title": "Champions League Winner",
+    "slug": "will-paris-saint-germain-win-the-uefa-champions-league"
+  },
+  {
+    "id": "508806",
+    "question": "Will the Indiana Pacers win the Eastern Conference?",
+    "description": "This market will resolve to \u201cYes\u201d if the Indiana Pacers win the 2024-2025 NBA Eastern Conference finals. Otherwise, this market will resolve to \u201cNo\u201d.\n\nThis market will resolve to \u201cNo\u201d if it becomes impossible for this team to win the 2024-25 NBA Eastern Conference finals based off the rules of the NBA.\n\nThe resolution source for this market will be information from the NBA.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-06-05T12:00:00Z",
+    "created_at": "2024-10-03T22:00:13.529373Z",
+    "closed_time": "2025-06-01 07:40:27+00",
+    "volume": 37391614.253381,
+    "category": "sports",
+    "event_title": "NBA Eastern Conference Champion",
+    "slug": "will-the-indiana-pacers-win-the-eastern-conference"
+  },
+  {
+    "id": "691855",
+    "question": "Will Anthony Joshua win his boxing match against Jake Paul?",
+    "description": "Jake Paul and Anthony Joshua are scheduled to compete in a professional boxing match on December 19, 2025.\n\nIf Jake Paul is declared the winner of this bout, this market will resolve to \"Jake Paul\".\n\nIf Anthony Joshua is declared the winner of this bout, this market will resolve to \"Anthony Joshua\".\n\nIf this fight is declared a draw, or if, for any reason, the match is not scored, ruled a No Contest, canceled, or postponed after January 31, 2026, this market will resolve to \"Draw/Not Scored\".\n\nThe primary resolution source for this market will be official information from the fight organizers. However, a consensus of credible reporting may also be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-12-19T00:00:00Z",
+    "created_at": "2025-11-19T17:14:04.51554Z",
+    "closed_time": "2025-12-20 08:33:46+00",
+    "volume": 19074523.591451,
+    "category": "sports",
+    "event_title": "Jake Paul vs. Anthony Joshua ",
+    "slug": "will-anthony-joshua-win-his-boxing-match-against-jake-paul"
+  },
+  {
+    "id": "507884",
+    "question": "Will the Oklahoma City Thunder win the 2025 NBA Finals?",
+    "description": "This market will resolve to \u201cYes\u201d if the Oklahoma City Thunder win the 2024-2025 NBA Championship. Otherwise, this market will resolve to \u201cNo\u201d.\n\nThis market will resolve to \u201cNo\u201d immediately if it becomes impossible for this team to become 2024-25 NBA Champion.\n\nThe resolution source for this market will be information from the NBA.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-06-23T12:00:00Z",
+    "created_at": "2024-09-24T15:28:42.840486Z",
+    "closed_time": "2025-06-23 07:32:33+00",
+    "volume": 17203993.307106,
+    "category": "sports",
+    "event_title": "NBA Champion",
+    "slug": "will-the-oklahoma-city-thunder-win-the-2025-nba-finals"
+  },
+  {
+    "id": "540234",
+    "question": "Will the Seattle Seahawks win Super Bowl 2026?",
+    "description": "This market will resolve to \"Yes\" if the Seattle Seahawks win Super Bowl LX. Otherwise, this market will resolve to \"No\".\n\nIf at any point it becomes impossible for this team to win the Super Bowl based on the rules of the NFL (e.g. they are eliminated in the playoff bracket), this market will resolve immediately to \"No\".",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2026-02-08T12:00:00Z",
+    "created_at": "2025-04-30T10:43:17.95034Z",
+    "closed_time": "2026-02-09 07:17:21+00",
+    "volume": 15295581.172679,
+    "category": "sports",
+    "event_title": "Big Game Champion 2026",
+    "slug": "will-the-seattle-seahawks-win-super-bowl-2026"
+  },
+  {
+    "id": "506747",
+    "question": "Liverpool wins the Premier League?",
+    "description": "This market will resolve to \u201cYes\u201d if Liverpool is the 2024-25 Premier League Champion. Otherwise, the market will resolve to \u201cNo\u201d.\n\nIf it is a mathematical certainty Liverpool will win, this market will immediately resolve to \u201cYes.\u201d Likewise, if it becomes mathematically impossible for Liverpool to win, this market will immediately resolve to \u201cNo.\u201d Potential retroactive points deductions past these points will have no bearing on this market\u2019s resolution.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-05-25T12:00:00Z",
+    "created_at": "2024-09-09T19:36:38.679705Z",
+    "closed_time": "2025-04-27 21:38:48+00",
+    "volume": 13840974.4237339,
+    "category": "sports",
+    "event_title": "Premier League Winner",
+    "slug": "liverpool-wins-the-premier-league"
+  },
+  {
+    "id": "503322",
+    "question": "Will the Eagles win Super Bowl 2025?",
+    "description": "This market will resolve to \"Yes\" if the Philadelphia Eagles win Super Bowl LIX. Otherwise, this market will resolve to \"No\".\n\nIf at any point it becomes impossible for this team to win the Super Bowl based on the rules of the NFL (e.g. they are eliminated in the playoff bracket), this market will resolve immediately to \"No\".",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-02-09T12:00:00Z",
+    "created_at": "2024-07-09T15:37:44.526787Z",
+    "closed_time": "2025-02-10 07:15:05+00",
+    "volume": 11829712.587561,
+    "category": "sports",
+    "event_title": "Super Bowl Champion 2025",
+    "slug": "will-the-eagles-win-super-bowl-2025"
+  },
+  {
+    "id": "525410",
+    "question": "Will the Los Angeles Dodgers win the 2025 World Series?",
+    "description": "This market will resolve according to the team that wins the 2025 MLB World Series. \n\nIf at any point it becomes impossible for this team to win the World Series based on the rules of the MLB (e.g., they are eliminated in the playoff bracket), this market will resolve immediately to \u201cNo\u201d.\n\nIf the 2025  MLB season is permanently canceled or has not been completed by February 28, 2026, 11:59 PM this market will resolve to \u201cOther\u201d.\n",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-10-31T12:00:00Z",
+    "created_at": "2025-02-26T18:37:27.649954Z",
+    "closed_time": "2025-11-02 07:46:27+00",
+    "volume": 10561644.990771,
+    "category": "sports",
+    "event_title": "World Series Champion 2025",
+    "slug": "will-the-los-angeles-dodgers-win-the-2025-world-series"
+  },
+  {
+    "id": "555793",
+    "question": "Will Cardi B perform during the Super Bowl LX halftime show?",
+    "description": "This market will resolve to \"Yes\" if Cardi B performs live and in person during the Super Bowl LX halftime show currently scheduled for February 8, 2026. Otherwise, this market will resolve to \"No.\"\n\nIf this event is cancelled or otherwise delayed beyond March 31, 2026, 11:59 PM ET, this market will resolve to \"No\".\n\nThe primary resolution source for this market will be footage of the Super Bowl LX halftime show, however a consensus of credible reporting will also be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2026-02-09T00:00:00Z",
+    "created_at": "2025-06-25T21:42:36.223077Z",
+    "closed_time": "2026-02-12 06:50:19+00",
+    "volume": 5565295.5688,
+    "category": "sports",
+    "event_title": "Who will perform at 2026 Big Game halftime show?",
+    "slug": "will-cardi-b-perform-during-the-super-bowl-lx-halftime-show"
+  },
+  {
+    "id": "541849",
+    "question": "Will Carlos Alcaraz win the 2025 French Open?",
+    "description": "This market will resolve to the player that wins the 2025 French Open Men\u2019s Singles Tournament.\n\nThe market will resolve to \u201cYes\u201d if listed player wins the 2025 French Open Men\u2019s Singles tournament. Otherwise, this market will resolve to \u201cNo\u201d.\n\nIf at any point it becomes impossible for this player to win the French Open Men\u2019s Singles Tournament per the rules of the French Open, this market will resolve to \u201cNo\u201d.\n\nThe primary resolution source will be official information from the French Open (https://www.rolandgarros.com/fr-fr/), however credible reporting may also be used.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "YES",
+    "final_prices": [
+      1.0,
+      0.0
+    ],
+    "end_date": "2025-06-08T12:00:00Z",
+    "created_at": "2025-05-06T14:30:37.8907Z",
+    "closed_time": "2025-06-08 22:09:32+00",
+    "volume": 5113394.389272,
+    "category": "sports",
+    "event_title": "2025 French Open Winner (M)",
+    "slug": "will-carlos-alcaraz-win-the-2025-french-open"
+  },
+  {
+    "id": "507892",
+    "question": "Will the Sacramento Kings win the 2025 NBA Finals?",
+    "description": "This market will resolve to \u201cYes\u201d if the Sacramento Kings win the 2024-2025 NBA Championship. Otherwise, this market will resolve to \u201cNo\u201d.\n\nThis market will resolve to \u201cNo\u201d if it becomes impossible for this team to become 2024-25 NBA Champion based off the rules of the NBA.\n\nThe resolution source for this market will be information from the NBA.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-06-23T12:00:00Z",
+    "created_at": "2024-09-24T15:33:30.214289Z",
+    "closed_time": "2025-04-17 08:51:19+00",
+    "volume": 378011506.511399,
+    "category": "sports",
+    "event_title": "NBA Champion",
+    "slug": "will-the-sacramento-kings-win-the-2025-nba-finals"
+  },
+  {
+    "id": "507894",
+    "question": "Will the Toronto Raptors win the 2025 NBA Finals?",
+    "description": "This market will resolve to \u201cYes\u201d if the Toronto Raptors win the 2024-2025 NBA Championship. Otherwise, this market will resolve to \u201cNo\u201d.\n\nThis market will resolve to \u201cNo\u201d if it becomes impossible for this team to become 2024-25 NBA Champion based off the rules of the NBA.\n\nThe resolution source for this market will be information from the NBA.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-06-23T12:00:00Z",
+    "created_at": "2024-09-24T15:34:33.830533Z",
+    "closed_time": "2025-04-02 06:13:03+00",
+    "volume": 154220299.964432,
+    "category": "sports",
+    "event_title": "NBA Champion",
+    "slug": "will-the-toronto-raptors-win-the-2025-nba-finals"
+  },
+  {
+    "id": "503301",
+    "question": "Will the Panthers win Super Bowl 2025?",
+    "description": "This market will resolve to \"Yes\" if the Carolina Panthers win Super Bowl LIX. Otherwise, this market will resolve to \"No\".\n\nIf at any point it becomes impossible for this team to win the Super Bowl based on the rules of the NFL (e.g. they are eliminated in the playoff bracket), this market will resolve immediately to \"No\".",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-02-09T12:00:00Z",
+    "created_at": "2024-07-09T14:59:57.650118Z",
+    "closed_time": "2024-12-16 00:49:34+00",
+    "volume": 139314923.974714,
+    "category": "sports",
+    "event_title": "Super Bowl Champion 2025",
+    "slug": "will-the-panthers-win-super-bowl-2025"
+  },
+  {
+    "id": "507286",
+    "question": "Will Aston Villa win the UEFA Champions League?",
+    "description": "This market will resolve to \u201cYes\u201d if Aston Villa wins the 2024-25 UEFA Champions League. Otherwise, this market will resolve to \u201cNo\u201d.\n\nIf at any point it becomes impossible for this team to win the 2024-2025 UEFA Champions League based on the rules of the tournament (e.g. they are eliminated), this market will resolve immediately to \u201cNo\u201d.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-05-31T12:00:00Z",
+    "created_at": "2024-09-17T17:21:16.527578Z",
+    "closed_time": "2025-04-16 00:18:15+00",
+    "volume": 133113813.382904,
+    "category": "sports",
+    "event_title": "Champions League Winner",
+    "slug": "will-aston-villa-win-the-uefa-champions-league"
+  },
+  {
+    "id": "507896",
+    "question": "Will the Washington Wizards win the 2025 NBA Finals?",
+    "description": "This market will resolve to \u201cYes\u201d if the Washington Wizards win the 2024-2025 NBA Championship. Otherwise, this market will resolve to \u201cNo\u201d.\n\nThis market will resolve to \u201cNo\u201d if it becomes impossible for this team to become 2024-25 NBA Champion based off the rules of the NBA.\n\nThe resolution source for this market will be information from the NBA.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-06-23T12:00:00Z",
+    "created_at": "2024-09-24T15:35:19.262234Z",
+    "closed_time": "2025-03-22 04:46:37+00",
+    "volume": 130194075.547845,
+    "category": "sports",
+    "event_title": "NBA Champion",
+    "slug": "will-the-washington-wizards-win-the-2025-nba-finals"
+  },
+  {
+    "id": "507895",
+    "question": "Will the Utah Jazz win the 2025 NBA Finals?",
+    "description": "This market will resolve to \u201cYes\u201d if the Utah Jazz win the 2024-2025 NBA Championship. Otherwise, this market will resolve to \u201cNo\u201d.\n\nThis market will resolve to \u201cNo\u201d if it becomes impossible for this team to become 2024-25 NBA Champion based off the rules of the NBA.\n\nThe resolution source for this market will be information from the NBA.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-06-23T12:00:00Z",
+    "created_at": "2024-09-24T15:35:02.582586Z",
+    "closed_time": "2025-03-11 06:37:23+00",
+    "volume": 129911351.465261,
+    "category": "sports",
+    "event_title": "NBA Champion",
+    "slug": "will-the-utah-jazz-win-the-2025-nba-finals"
+  },
+  {
+    "id": "503314",
+    "question": "Will the Raiders win Super Bowl 2025?",
+    "description": "This market will resolve to \"Yes\" if the Las Vegas Raiders win Super Bowl LIX. Otherwise, this market will resolve to \"No\".\n\nIf at any point it becomes impossible for this team to win the Super Bowl based on the rules of the NFL (e.g. they are eliminated in the playoff bracket), this market will resolve immediately to \"No\".",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-02-09T12:00:00Z",
+    "created_at": "2024-07-09T15:28:42.42275Z",
+    "closed_time": "2024-11-30 02:39:51+00",
+    "volume": 123969933.295517,
+    "category": "sports",
+    "event_title": "Super Bowl Champion 2025",
+    "slug": "will-the-raiders-win-super-bowl-2025"
+  },
+  {
+    "id": "503327",
+    "question": "Will the Titans win Super Bowl 2025?",
+    "description": "This market will resolve to \"Yes\" if the Tennessee Titans win Super Bowl LIX. Otherwise, this market will resolve to \"No\".\n\nIf at any point it becomes impossible for this team to win the Super Bowl based on the rules of the NFL (e.g. they are eliminated in the playoff bracket), this market will resolve immediately to \"No\".",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-02-09T12:00:00Z",
+    "created_at": "2024-07-09T16:00:51.730176Z",
+    "closed_time": "2024-12-08 23:57:34+00",
+    "volume": 119500829.411718,
+    "category": "sports",
+    "event_title": "Super Bowl Champion 2025",
+    "slug": "will-the-titans-win-super-bowl-2025"
+  },
+  {
+    "id": "507859",
+    "question": "Will the Charlotte Hornets win the 2025 NBA Finals?",
+    "description": "This market will resolve to \u201cYes\u201d if the Charlotte Hornets win the 2024-2025 NBA Championship. Otherwise, this market will resolve to \u201cNo\u201d.\n\nThis market will resolve to \u201cNo\u201d if it becomes impossible for this team to become 2024-25 NBA Champion based off the rules of the NBA.\n\nThe resolution source for this market will be information from the NBA.",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-06-23T12:00:00Z",
+    "created_at": "2024-09-24T15:19:44.221043Z",
+    "closed_time": "2025-03-24 04:10:55+00",
+    "volume": 116668813.604393,
+    "category": "sports",
+    "event_title": "NBA Champion",
+    "slug": "will-the-charlotte-hornets-win-the-2025-nba-finals"
+  },
+  {
+    "id": "503320",
+    "question": "Will the Giants win Super Bowl 2025?",
+    "description": "This market will resolve to \"Yes\" if the New York Giants win Super Bowl LIX. Otherwise, this market will resolve to \"No\".\n\nIf at any point it becomes impossible for this team to win the Super Bowl based on the rules of the NFL (e.g. they are eliminated in the playoff bracket), this market will resolve immediately to \"No\".",
+    "outcomes": [
+      "Yes",
+      "No"
+    ],
+    "resolution": "NO",
+    "final_prices": [
+      0.0,
+      1.0
+    ],
+    "end_date": "2025-02-09T12:00:00Z",
+    "created_at": "2024-07-09T15:36:12.169062Z",
+    "closed_time": "2024-11-29 04:32:09+00",
+    "volume": 107857306.638451,
+    "category": "sports",
+    "event_title": "Super Bowl Champion 2025",
+    "slug": "will-the-giants-win-super-bowl-2025"
+  }
+]
